@@ -42,7 +42,7 @@ Copy the photos and map images from the old site into these folders, then match 
 - `profile.js`: real email address and LinkedIn URL
 - `projects.js`: the problem / data / method / result text for each featured project, and add a real metric where you have one (for example mAP or accuracy on a named split)
 - `projects.js`: GitHub and live-demo links (People Group Explorer's Vercel URL)
-- `experience.js`: bullet points for Compass Group and Lumon Solutions, and the Lumon start date
+- `experience.js`: bullet points for Compass Group
 
 ## Deploying
 

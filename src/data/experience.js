@@ -23,14 +23,6 @@ export const experience = [
     ],
   },
   {
-    role: 'Data Center Technician',
-    org: 'Lumon Solutions',
-    place: 'Springfield, MO',
-    period: '2026 – Present',
-    current: true,
-    points: ['Hourly on-site data center support.'],
-  },
-  {
     role: 'Graduate Research Assistant',
     org: 'SEES Lab, Missouri State University',
     place: 'Springfield, MO',
