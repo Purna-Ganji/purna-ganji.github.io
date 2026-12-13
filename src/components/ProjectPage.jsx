@@ -9,7 +9,7 @@ const steps = [
 ];
 
 export default function ProjectPage({ project }) {
-  const featured = projects.filter((p) => p.featured);
+  const featured = projects.filter((p) => p.problem || p.method || p.result);
   const idx = featured.findIndex((p) => p.slug === project.slug);
   const next = idx >= 0 ? featured[(idx + 1) % featured.length] : null;
   const { github, demo, doc, poster } = project.links;
@@ -18,7 +18,7 @@ export default function ProjectPage({ project }) {
     <article className="section project-page">
       <div className="container narrow">
         <a className="back" href="#">
-          ← All projects
+          ← Back to all work
         </a>
         <div className="tag-row">
           {project.tags.map((t) => (
@@ -28,35 +28,38 @@ export default function ProjectPage({ project }) {
           ))}
         </div>
         <h1>{project.title}</h1>
-        <p className="muted mono">{project.period}</p>
+        <p className="meta">
+          {project.period}
+          {project.context && ` · ${project.context}`}
+        </p>
         <p className="lede">{project.summary}</p>
 
         {(github || demo || doc || poster) && (
           <div className="btn-row">
             {demo && (
-              <a className="btn primary" href={demo} target="_blank" rel="noreferrer">
+              <a className="btn btn-primary" href={demo} target="_blank" rel="noreferrer">
                 Live demo
               </a>
             )}
             {github && (
-              <a className="btn" href={github} target="_blank" rel="noreferrer">
+              <a className="btn btn-ghost" href={github} target="_blank" rel="noreferrer">
                 Code
               </a>
             )}
             {doc && (
-              <a className="btn" href={doc} target="_blank" rel="noreferrer">
+              <a className="btn btn-ghost" href={doc} target="_blank" rel="noreferrer">
                 Report
               </a>
             )}
             {poster && (
-              <a className="btn" href={poster} target="_blank" rel="noreferrer">
+              <a className="btn btn-ghost" href={poster} target="_blank" rel="noreferrer">
                 Poster (PDF)
               </a>
             )}
           </div>
         )}
 
-        <ProjectImage src={project.image} title={project.title} className="hero-img" />
+        <ProjectImage src={project.image} title={project.title} className="hero-img glass" />
 
         <div className="case-steps">
           {steps.map(([key, label]) =>
@@ -70,11 +73,7 @@ export default function ProjectPage({ project }) {
         </div>
 
         <h2 className="sub-title">Tools</h2>
-        <div className="tech-row">
-          {project.tech.map((t) => (
-            <span key={t}>{t}</span>
-          ))}
-        </div>
+        <p className="stack">{project.tech.join(' · ')}</p>
 
         {next && next.slug !== project.slug && (
           <a className="next-card" href={`#/project/${next.slug}`}>

@@ -1,5 +1,6 @@
-// `featured: true` projects get a full case-study page (problem → data → method → result).
-// Everything else appears in the filterable "More work" grid.
+// `primary: true` projects are the large cards under "Selected projects" (use `points` for 3 result-led bullets).
+// Everything else appears in the filterable "More projects" grid.
+// Projects with problem / data / method / result text also get a case-study page (#/project/slug).
 // Images go in public/images/projects/ and are referenced as '/images/projects/name.jpg'.
 // Leave a link as '' to hide its button.
 // `doc` is a report or write-up, e.g. a Google Drive share link (Anyone with the link: Viewer).
@@ -7,6 +8,14 @@
 export const projects = [
   {
     slug: 'treasure-beach-structure-mapping',
+    primary: true,
+    context: 'Graduate research · SEES Lab',
+    subtitle: 'Deep learning building detection for flood-exposure mapping',
+    points: [
+      'Trained a Mask R-CNN instance-segmentation model on tiled high-resolution UAV orthomosaics with hand-labelled building outlines.',
+      'Merged tile predictions back into georeferenced building footprints for flood-exposure analysis in ArcGIS Pro.',
+      'The model detected over 85% of the structures in the study area; the map was presented as a poster at the Missouri State Interdisciplinary Forum (March 2025).',
+    ],
     title: 'AI-Driven Structure Mapping in Flood-Prone Treasure Beach, Jamaica',
     period: 'Dec 2024 – Feb 2025',
     tags: ['GeoAI', 'UAV', 'Deep Learning'],
@@ -67,7 +76,15 @@ export const projects = [
   },
   {
     slug: 'vineyard-uav-acquisition',
-    title: 'UAV Multispectral, Thermal & LiDAR Acquisition at a Missouri Vineyard',
+    primary: true,
+    context: 'Graduate research · Fruit Experiment Station, Mountain Grove',
+    subtitle: 'Multispectral, thermal and LiDAR mapping of vineyard rows and walnut trees',
+    points: [
+      'Planned and flew UAV missions with a 7-band multispectral camera, thermal and LiDAR sensors, handling flight logs, batteries, firmware and pre-flight checks.',
+      'Processed imagery and point clouds in DJI Terra and Agisoft Metashape Professional into orthomosaics, 3D surface models and point clouds.',
+      'Integrated the remote sensing outputs with spatial data in ArcGIS Pro for agricultural and environmental analysis.',
+    ],
+    title: 'UAV Multispectral, Thermal & LiDAR Mapping at the Mountain Grove Vineyard',
     period: '2025',
     tags: ['UAV', 'Remote Sensing'],
     featured: false,
@@ -78,6 +95,14 @@ export const projects = [
   },
   {
     slug: 'sentinel-landcover',
+    primary: true,
+    context: 'Remote sensing coursework',
+    subtitle: 'Supervised classification of Sentinel-2 satellite imagery',
+    points: [
+      'Classified Sentinel-2 scenes into land-cover classes with a supervised Support Vector Machine.',
+      'Evaluated the classification with a confusion matrix to measure per-class accuracy.',
+      'Compared classified dates to detect and map land-cover change.',
+    ],
     title: 'Sentinel-2 Land-Cover Classification & Change Detection',
     period: '2025',
     tags: ['Remote Sensing', 'Data Science'],

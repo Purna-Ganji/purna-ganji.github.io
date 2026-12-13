@@ -20,7 +20,7 @@ export default function Gallery() {
     <section id="maps" className="section">
       <div className="container">
         <h2 className="section-title">Cartography</h2>
-        <p className="prose muted">Thematic maps of U.S., state and international data. Click a map to enlarge it.</p>
+        <p className="section-intro">Thematic maps of U.S., state and international data: choropleths, bivariate maps, cartograms, flow maps and interpolated surfaces. Click a map to enlarge it.</p>
         <div className="gallery">
           {maps.map((m, i) => (
             <button key={m.title} className="gallery-item" onClick={() => setOpen(i)}>

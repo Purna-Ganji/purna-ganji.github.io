@@ -6,38 +6,47 @@ export default function Hero() {
   const [photoOk, setPhotoOk] = useState(true);
 
   return (
-    <section className="hero">
-      <div className="container hero-inner">
-        <div className="hex-photo">
-          {photoOk ? (
-            <img src={profile.photo} alt={profile.name} onError={() => setPhotoOk(false)} />
-          ) : (
-            <div className="photo-fallback">PG</div>
-          )}
+    <section className="hero section">
+      <div className="hex-bg" aria-hidden="true" />
+      <div className="container hero-grid">
+        <div>
+          <p className="kicker">{profile.kicker}</p>
+          <h1>{profile.name}</h1>
+          <p className="hero-role">{profile.headline}</p>
+          <p className="hero-copy">{profile.intro}</p>
+          <div className="hero-cta">
+            <button className="btn btn-primary" onClick={() => scrollToSection('projects')}>
+              See selected work
+            </button>
+            {profile.resume && (
+              <a className="btn btn-ghost" href={profile.resume} target="_blank" rel="noreferrer">
+                Download résumé
+              </a>
+            )}
+            {profile.links.linkedin && (
+              <a className="btn btn-ghost" href={profile.links.linkedin} target="_blank" rel="noreferrer">
+                LinkedIn
+              </a>
+            )}
+          </div>
         </div>
-        <h1 className="glow">{profile.name}</h1>
-        <p className="roles">
-          {profile.roles.map((r, i) => (
-            <span key={r}>
-              {i > 0 && <span className="sep"> | </span>}
-              {r}
-            </span>
-          ))}
-        </p>
-        <p className="lede">{profile.tagline}</p>
-        <div className="btn-row center">
-          <button className="btn primary" onClick={() => scrollToSection('projects')}>
-            View projects
-          </button>
-          <button className="btn" onClick={() => scrollToSection('skills')}>
-            Technical skills
-          </button>
-          {profile.resume && (
-            <a className="btn" href={profile.resume} target="_blank" rel="noreferrer">
-              Résumé
-            </a>
-          )}
-        </div>
+        <aside className="hero-card glass" aria-label={`Quick facts about ${profile.name}`}>
+          <div className="hex-photo">
+            {photoOk ? (
+              <img src={profile.photo} alt={`Portrait of ${profile.name}`} onError={() => setPhotoOk(false)} />
+            ) : (
+              <div className="photo-fallback">PG</div>
+            )}
+          </div>
+          <ul>
+            {profile.quickFacts.map(([k, v]) => (
+              <li key={k}>
+                <span>{k}</span>
+                <strong>{v}</strong>
+              </li>
+            ))}
+          </ul>
+        </aside>
       </div>
     </section>
   );

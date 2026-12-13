@@ -2,32 +2,27 @@ import { experience } from '../data/experience.js';
 
 export default function Experience() {
   return (
-    <section id="experience" className="section alt">
+    <section id="experience" className="section">
       <div className="container">
         <h2 className="section-title">Experience</h2>
-        <ol className="timeline">
+        <div className="timeline">
           {experience.map((job) => (
-            <li key={job.role + job.org} className="panel">
-              <div className="tl-head">
-                <div>
-                  <h3>
-                    {job.role}
-                    {job.current && <span className="now">Now</span>}
-                  </h3>
-                  <span className="org">
-                    {job.org} · {job.place}
-                  </span>
-                </div>
-                <span className="muted mono">{job.period}</span>
-              </div>
+            <article key={job.role + job.org} className="timeline-card glass">
+              <p className="meta">
+                {job.period} · {job.place}
+                {job.current && <span className="now">Current</span>}
+              </p>
+              <h3>
+                {job.role} <span>· {job.org}</span>
+              </h3>
               <ul>
                 {job.points.map((pt) => (
                   <li key={pt}>{pt}</li>
                 ))}
               </ul>
-            </li>
+            </article>
           ))}
-        </ol>
+        </div>
       </div>
     </section>
   );

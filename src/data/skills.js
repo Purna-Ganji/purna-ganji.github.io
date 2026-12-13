@@ -124,7 +124,7 @@ export const skills = [
       t('Projections & coordinate systems'),
       t('Data quality assurance'),
       t('Metadata creation'),
-      t('Satellite imagery interpretation'),
+      t('Imagery interpretation'),
       t('Raster processing'),
       t('GPS data collection'),
     ],

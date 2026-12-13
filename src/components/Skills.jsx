@@ -5,19 +5,19 @@ export default function Skills() {
   return (
     <section id="skills" className="section">
       <div className="container">
-        <h2 className="section-title">Technical stack</h2>
+        <h2 className="section-title">Technical skills</h2>
         <div className="skills-grid">
           {skills.map((s) => (
-            <div key={s.group} className="panel skill-card">
+            <article key={s.group} className="glass skill-card">
               <h3>{s.group}</h3>
               <Honeycomb items={s.items} />
-            </div>
+            </article>
           ))}
-          <div className="panel skill-card">
+          <article className="glass skill-card">
             <h3>Languages spoken</h3>
-            <p className="muted center-note">Fluent in English and Telugu; conversational Hindi and Spanish.</p>
+            <p className="note">Fluent in English and Telugu; conversational Hindi and Spanish.</p>
             <Honeycomb items={languages.map((name) => ({ name }))} />
-          </div>
+          </article>
         </div>
       </div>
     </section>

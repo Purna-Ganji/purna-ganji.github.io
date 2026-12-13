@@ -3,9 +3,15 @@
 
 export const profile = {
   name: 'Purna Ganji',
-  roles: ['GIS Analyst', 'GeoAI & Deep Learning Researcher', 'UAV Remote Sensing', 'IT Technician'],
-  tagline:
-    'I turn drone and satellite imagery into maps and models, train deep learning models that read aerial imagery, and keep the IT systems behind the work running.',
+  kicker: 'Springfield, Missouri · GIS, GeoAI & IT',
+  headline: 'GIS analyst and GeoAI researcher turning drone and satellite imagery into maps and models',
+  intro:
+    "I'm a Missouri State M.S. graduate in Natural and Applied Sciences. I've flown multispectral, thermal and LiDAR drone missions, trained a Mask R-CNN model that detected over 85% of buildings in flood-prone Treasure Beach, Jamaica, and resolved 98% of IT support tickets on first contact.",
+  quickFacts: [
+    ['Education', 'M.S., Natural & Applied Sciences · Missouri State · 2026'],
+    ['Featured work', 'Treasure Beach structure mapping · Vineyard UAV mapping'],
+    ['Primary tools', 'ArcGIS Pro, Python, PyTorch, Agisoft Metashape'],
+  ],
   location: 'Springfield, Missouri',
   photo: '/images/profile.jpg',
   resume: '', // add public/resume.pdf (or a Google Drive link), then set it here
@@ -15,7 +21,7 @@ export const profile = {
     linkedin: 'https://www.linkedin.com/in/purna-ganji-949138365',
   },
   about: [
-    { title: 'GIS', text: 'I hold an M.S. in Natural and Applied Sciences from Missouri State University (GIS and Data Science), with graduate certificates in Data Science and Geospatial Sciences. I work in ArcGIS Pro, ArcGIS Online and ArcPy: spatial analysis, interpolation, viewshed and watershed modelling, geodatabase management, georeferencing and digitizing, and thematic cartography from choropleths and bivariate maps to cartograms and flow maps.' },
+    { title: 'GIS', text: 'I hold an M.S. in Natural and Applied Sciences from Missouri State University, an interdisciplinary degree spanning computer science, GIS, AI and data science, with graduate certificates in Data Science and Geospatial Sciences. I work in ArcGIS Pro, ArcGIS Online and ArcPy: spatial analysis, interpolation, viewshed and watershed modelling, geodatabase management, georeferencing and digitizing, and thematic cartography from choropleths and bivariate maps to cartograms and flow maps.' },
     { title: 'Remote sensing, AI & deep learning', text: 'As a Graduate Research Assistant in the SEES Lab, I planned and flew UAV missions with multispectral, thermal and LiDAR sensors, processed the data into orthomosaics and point clouds, and built deep learning models on the results. My Mask R-CNN model mapped buildings in flood-prone Treasure Beach, Jamaica, from drone imagery and detected over 85% of structures. I added LIME and SHAP explanations to make those models easier to trust, classified Sentinel-2 land cover with SVMs, and now train YOLO11 segmentation models for vineyard mapping as a remote research intern with the Lincoln Centre for Autonomous Systems (L-CAS).' },
     { title: 'IT & systems', text: 'I bring more than four years of IT and systems experience. At Tata Consultancy Services and Amaravathi Software Innovations I administered Active Directory and built MuleSoft APIs. As an IT Technician at Missouri State I resolved 98% of support tickets on first contact. Today I lead IT operations for Compass Group in Springfield. That background shows in how I build pipelines and tools that other people can actually run.' },
   ],

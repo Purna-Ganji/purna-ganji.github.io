@@ -2,8 +2,9 @@ import { useEffect, useState } from 'react';
 import Nav from './components/Nav.jsx';
 import Hero from './components/Hero.jsx';
 import About from './components/About.jsx';
-import FeaturedProjects from './components/FeaturedProjects.jsx';
-import MoreWork from './components/MoreWork.jsx';
+import Projects from './components/Projects.jsx';
+import Results from './components/Results.jsx';
+import Education from './components/Education.jsx';
 import Gallery from './components/Gallery.jsx';
 import Experience from './components/Experience.jsx';
 import Skills from './components/Skills.jsx';
@@ -44,18 +45,19 @@ export default function App() {
         ) : (
           <>
             <Hero />
+            <Projects />
+            <Results />
+            <Gallery />
             <About />
             <Experience />
-            <FeaturedProjects />
-            <MoreWork />
-            <Gallery />
             <Skills />
+            <Education />
             <Contact />
           </>
         )}
       </main>
       <footer className="footer">
-        <div className="container">© {new Date().getFullYear()} Purna Ganji · Analyst, researcher & developer</div>
+        <div className="container">© {new Date().getFullYear()} Purna Ganji</div>
       </footer>
     </>
   );

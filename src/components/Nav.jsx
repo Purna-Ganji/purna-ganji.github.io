@@ -1,12 +1,12 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { profile } from '../data/profile.js';
 
 const sections = [
-  ['about', 'About'],
-  ['experience', 'Experience'],
-  ['projects', 'Projects'],
+  ['projects', 'Work'],
   ['maps', 'Maps'],
+  ['experience', 'Experience'],
   ['skills', 'Skills'],
+  ['education', 'Education'],
   ['contact', 'Contact'],
 ];
 
@@ -23,6 +23,12 @@ export function scrollToSection(id) {
 export default function Nav({ onProjectPage }) {
   const [open, setOpen] = useState(false);
 
+  useEffect(() => {
+    const close = () => setOpen(false);
+    window.addEventListener('hashchange', close);
+    return () => window.removeEventListener('hashchange', close);
+  }, []);
+
   const go = (id) => {
     setOpen(false);
     scrollToSection(id);
@@ -30,7 +36,7 @@ export default function Nav({ onProjectPage }) {
 
   return (
     <header className="nav">
-      <div className="container nav-inner">
+      <div className="container nav-inner glass">
         <button
           className="brand"
           onClick={() => {
@@ -39,7 +45,7 @@ export default function Nav({ onProjectPage }) {
             else window.scrollTo({ top: 0, behavior: 'smooth' });
           }}
         >
-          {profile.name}
+          PG
         </button>
 
         <nav className={open ? 'nav-links open' : 'nav-links'}>
@@ -56,8 +62,10 @@ export default function Nav({ onProjectPage }) {
         </nav>
 
         <div className="nav-actions">
-          <button className="icon-btn menu-btn" onClick={() => setOpen(!open)} aria-label="Menu" aria-expanded={open}>
-            {open ? '✕' : '☰'}
+          <button className="menu-btn" onClick={() => setOpen(!open)} aria-label="Toggle navigation" aria-expanded={open}>
+            <span />
+            <span />
+            <span />
           </button>
         </div>
       </div>

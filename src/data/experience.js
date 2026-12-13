@@ -76,10 +76,10 @@ export const experience = [
 
 export const education = [
   {
-    degree: 'M.S., Natural and Applied Sciences (GIS & Data Science)',
+    degree: 'M.S., Natural and Applied Sciences',
     org: 'Missouri State University',
     period: 'Aug 2024 – May 2026',
-    detail: 'GPA 3.69 / 4.00 · Graduate certificates in Data Science and Geospatial Sciences',
+    detail: 'Interdisciplinary degree spanning computer science, GIS, AI and data science · GPA 3.69 / 4.00 · Graduate certificates in Data Science and Geospatial Sciences',
   },
   {
     degree: 'B.Tech., Computer Science and Engineering',
@@ -102,4 +102,11 @@ export const presentations = [
     date: 'March 2025',
     file: '',
   },
+];
+
+// Shown under Education.
+export const coursework = [
+  'Deep Learning', 'Remote Sensing', 'Geospatial Sciences', 'Data Science', 'Data Analytics', 'Statistics',
+  'Research Methods', 'Advanced Data Structures', 'Database Management Systems', 'Operating Systems',
+  'Computer Networking', 'Web Development',
 ];
