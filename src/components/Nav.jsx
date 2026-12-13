@@ -3,9 +3,9 @@ import { profile } from '../data/profile.js';
 
 const sections = [
   ['about', 'About'],
+  ['experience', 'Experience'],
   ['projects', 'Projects'],
   ['maps', 'Maps'],
-  ['experience', 'Experience'],
   ['skills', 'Skills'],
   ['contact', 'Contact'],
 ];
@@ -20,7 +20,7 @@ export function scrollToSection(id) {
   }
 }
 
-export default function Nav({ onProjectPage, theme, onToggleTheme }) {
+export default function Nav({ onProjectPage }) {
   const [open, setOpen] = useState(false);
 
   const go = (id) => {
@@ -56,10 +56,7 @@ export default function Nav({ onProjectPage, theme, onToggleTheme }) {
         </nav>
 
         <div className="nav-actions">
-          <button className="icon-btn" onClick={onToggleTheme} aria-label="Toggle dark mode">
-            {theme === 'dark' ? '☀' : '☾'}
-          </button>
-          <button className="icon-btn menu-btn" onClick={() => setOpen(!open)} aria-label="Menu">
+          <button className="icon-btn menu-btn" onClick={() => setOpen(!open)} aria-label="Menu" aria-expanded={open}>
             {open ? '✕' : '☰'}
           </button>
         </div>

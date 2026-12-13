@@ -18,19 +18,8 @@ function readRoute() {
   return match ? match[1] : null;
 }
 
-function readTheme() {
-  try {
-    const saved = localStorage.getItem('theme');
-    if (saved) return saved;
-  } catch {
-    // storage unavailable; fall through to system preference
-  }
-  return window.matchMedia?.('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-}
-
 export default function App() {
   const [slug, setSlug] = useState(readRoute);
-  const [theme, setTheme] = useState(readTheme);
 
   useEffect(() => {
     const onHash = () => {
@@ -41,39 +30,32 @@ export default function App() {
     return () => window.removeEventListener('hashchange', onHash);
   }, []);
 
-  useEffect(() => {
-    document.documentElement.dataset.theme = theme;
-    try {
-      localStorage.setItem('theme', theme);
-    } catch {
-      // ignore
-    }
-  }, [theme]);
-
   const project = slug ? projects.find((p) => p.slug === slug) : null;
-  const toggleTheme = () => setTheme((t) => (t === 'dark' ? 'light' : 'dark'));
 
   return (
     <>
-      <Nav onProjectPage={Boolean(project)} theme={theme} onToggleTheme={toggleTheme} />
-      <main>
+      <a className="skip-link" href="#main" onClick={(e) => { e.preventDefault(); document.getElementById('main')?.focus(); }}>
+        Skip to content
+      </a>
+      <Nav onProjectPage={Boolean(project)} />
+      <main id="main" tabIndex={-1}>
         {project ? (
           <ProjectPage project={project} />
         ) : (
           <>
             <Hero />
             <About />
+            <Experience />
             <FeaturedProjects />
             <MoreWork />
             <Gallery />
-            <Experience />
             <Skills />
             <Contact />
           </>
         )}
       </main>
       <footer className="footer">
-        <div className="container">© {new Date().getFullYear()} Purna Ganji · Built with React</div>
+        <div className="container">© {new Date().getFullYear()} Purna Ganji · Analyst, researcher & developer</div>
       </footer>
     </>
   );

@@ -12,7 +12,7 @@ export default function ProjectPage({ project }) {
   const featured = projects.filter((p) => p.featured);
   const idx = featured.findIndex((p) => p.slug === project.slug);
   const next = idx >= 0 ? featured[(idx + 1) % featured.length] : null;
-  const { github, demo, poster } = project.links;
+  const { github, demo, doc, poster } = project.links;
 
   return (
     <article className="section project-page">
@@ -31,7 +31,7 @@ export default function ProjectPage({ project }) {
         <p className="muted mono">{project.period}</p>
         <p className="lede">{project.summary}</p>
 
-        {(github || demo || poster) && (
+        {(github || demo || doc || poster) && (
           <div className="btn-row">
             {demo && (
               <a className="btn primary" href={demo} target="_blank" rel="noreferrer">
@@ -41,6 +41,11 @@ export default function ProjectPage({ project }) {
             {github && (
               <a className="btn" href={github} target="_blank" rel="noreferrer">
                 Code
+              </a>
+            )}
+            {doc && (
+              <a className="btn" href={doc} target="_blank" rel="noreferrer">
+                Report
               </a>
             )}
             {poster && (

@@ -3,21 +3,36 @@
 
 export const profile = {
   name: 'Purna Ganji',
-  headline: 'GIS, Remote Sensing & GeoAI',
+  roles: ['GIS Analyst', 'GeoAI & Deep Learning Researcher', 'UAV Remote Sensing', 'IT Technician'],
   tagline:
-    'I turn drone and satellite imagery into maps and models: UAV photogrammetry and LiDAR, deep learning on aerial imagery, and geospatial analysis in ArcGIS Pro and Python.',
+    'I turn drone and satellite imagery into maps and models, train deep learning models that read aerial imagery, and keep the IT systems behind the work running.',
   location: 'Springfield, Missouri',
   photo: '/images/profile.jpg',
-  resume: '', // add public/resume.pdf, then set this to '/resume.pdf'
-  email: 'your.email@example.com', // replace with your professional email
+  resume: '', // add public/resume.pdf (or a Google Drive link), then set it here
+  email: 'gopalpurna651@gmail.com',
   links: {
     github: 'https://github.com/Purna-Ganji',
-    linkedin: '', // e.g. https://www.linkedin.com/in/your-handle
+    linkedin: 'https://www.linkedin.com/in/purna-ganji-949138365',
   },
   about: [
-    'I hold an M.S. in Natural and Applied Sciences from Missouri State University (GIS and Data Science), with graduate certificates in Data Science and Geospatial Sciences. As a Graduate Research Assistant in the SEES Lab, I flew and processed UAV multispectral, thermal and LiDAR data and built deep learning models that map structures and crops from aerial imagery.',
-    'Before graduate school I spent four years as a systems engineer at Tata Consultancy Services and Amaravathi Software Innovations, working on Active Directory and MuleSoft API development. That background shows up in how I build pipelines and tools that other people can actually run.',
-    'Today I lead IT operations for Compass Group in Springfield and continue research as a remote intern with the Lincoln Centre for Autonomous Systems (L-CAS), working on vineyard mapping from UAV imagery.',
+    { title: 'GIS', text: 'I hold an M.S. in Natural and Applied Sciences from Missouri State University (GIS and Data Science), with graduate certificates in Data Science and Geospatial Sciences. I work in ArcGIS Pro, ArcGIS Online and ArcPy: spatial analysis, interpolation, viewshed and watershed modelling, geodatabase management, georeferencing and digitizing, and thematic cartography from choropleths and bivariate maps to cartograms and flow maps.' },
+    { title: 'Remote sensing, AI & deep learning', text: 'As a Graduate Research Assistant in the SEES Lab, I planned and flew UAV missions with multispectral, thermal and LiDAR sensors, processed the data into orthomosaics and point clouds, and built deep learning models on the results. My Mask R-CNN model mapped buildings in flood-prone Treasure Beach, Jamaica, from drone imagery and detected over 85% of structures. I added LIME and SHAP explanations to make those models easier to trust, classified Sentinel-2 land cover with SVMs, and now train YOLO11 segmentation models for vineyard mapping as a remote research intern with the Lincoln Centre for Autonomous Systems (L-CAS).' },
+    { title: 'IT & systems', text: 'I bring more than four years of IT and systems experience. At Tata Consultancy Services and Amaravathi Software Innovations I administered Active Directory and built MuleSoft APIs. As an IT Technician at Missouri State I resolved 98% of support tickets on first contact. Today I lead IT operations for Compass Group in Springfield. That background shows in how I build pipelines and tools that other people can actually run.' },
   ],
-  focus: ['UAV photogrammetry & LiDAR', 'Deep learning on aerial imagery', 'Spatial analysis & cartography', 'Explainable AI for geospatial models'],
+  // Headline numbers, shown as a strip under About. Only real, checkable figures.
+  highlights: [
+    { value: '85%+', label: 'of structures detected by the Treasure Beach Mask R-CNN model' },
+    { value: '98%', label: 'of IT support tickets resolved on first contact at Missouri State' },
+    { value: '120+', label: 'service requests handled daily at Tata Consultancy Services' },
+    { value: '16', label: 'thematic maps in the cartography gallery' },
+  ],
+  // Social honeycomb in the Contact section. Icons live in public/icons/.
+  social: [
+    { name: 'LinkedIn', href: 'https://www.linkedin.com/in/purna-ganji-949138365', icon: '/icons/linkedin.svg', color: '#0a66c2' },
+    { name: 'GitHub', href: 'https://github.com/Purna-Ganji', icon: '/icons/github-social.svg', color: '#2b2b2b' },
+    { name: 'Gmail', title: 'gopalpurna651@gmail.com', href: 'mailto:gopalpurna651@gmail.com', icon: '/icons/gmail.svg', color: '#111111' },
+    { name: 'WhatsApp', title: 'WhatsApp +1 417-353-5870', href: 'https://wa.me/14173535870', icon: '/icons/whatsapp.svg', color: '#1a9e4b' },
+    { name: 'Facebook', href: 'https://www.facebook.com/profile.php?id=61560554405724', icon: '/icons/facebook.svg', color: '#0866FF' },
+    { name: 'Instagram', href: 'https://www.instagram.com/darth._nemesis/', icon: '/icons/instagram.svg', color: '#b3245f' },
+  ],
 };

@@ -28,9 +28,12 @@ export const experience = [
     place: 'Springfield, MO',
     period: 'Nov 2024 – May 2026',
     points: [
-      'Deep learning, spatial analysis and mapping for agricultural and coastal research under Dr. Toby Dogwiler.',
-      'Planned and flew UAV missions with multispectral, thermal and LiDAR sensors over vineyards and walnut orchards; handled flight logs, batteries, firmware and pre-flight checks.',
-      'Processed imagery into orthomosaics and point clouds with Agisoft Metashape, DJI Terra and ArcGIS Pro.',
+      'Research assistant to Dr. Toby Dogwiler, School of Earth, Environment and Sustainability.',
+      'AI-driven structure mapping for flood-risk assessment: built a Mask R-CNN deep learning model that detected over 85% of buildings in UAV imagery of Treasure Beach, Jamaica.',
+      'Planned and flew UAV missions with multispectral, thermal and LiDAR sensors over vineyards and walnut orchards at the Fruit Experiment Station, Mountain Grove; handled flight logs, batteries, firmware and pre-flight checks.',
+      'Processed imagery and point clouds in DJI Terra and Agisoft Metashape Professional into orthomosaics, 3D surface models and point clouds, then analysed them in ArcGIS Pro.',
+      'Conducted spatial data analysis for environmental-sustainability research; digitized maps and plans, and managed spatial data in ArcGIS and Excel.',
+      'Produced custom maps for ad-hoc faculty requests and presented findings to faculty in PowerPoint.',
     ],
   },
   {
@@ -38,21 +41,36 @@ export const experience = [
     org: 'Information Services, Missouri State University',
     place: 'Springfield, MO',
     period: 'Feb 2025 – Aug 2025',
-    points: ['Help desk and computer lab support, with ticket documentation.'],
+    points: [
+      'Resolved 98% of support tickets on first contact for students, faculty and staff by phone, live chat and in person.',
+      'Kept User Support\'s open-access computer labs and call center running day to day.',
+      'Troubleshot software, university systems, computers, mobile devices, peripherals, network connections and printers.',
+      'Deployed and configured computers with the required software and security updates for classroom and administrative use.',
+      'Documented every support interaction in the work management system and wrote technical documentation, handling sensitive university data confidentially.',
+    ],
   },
   {
     role: 'Systems Engineer',
     org: 'Amaravathi Software Innovations',
     place: 'India',
     period: 'Jul 2022 – May 2024',
-    points: ['Designed and developed APIs in MuleSoft using RAML.'],
+    points: [
+      'Designed and developed RAML-based APIs on MuleSoft Anypoint Platform and built Mule flows integrating data from multiple sources.',
+      'Handled client communication and technical queries directly.',
+      'Contributed to special IT projects: system updates, hardware installations and process improvements.',
+      'Presented weekly progress reports to stakeholders and documented all support work in the IT work management system.',
+    ],
   },
   {
     role: 'Assistant Systems Engineer',
     org: 'Tata Consultancy Services',
     place: 'India',
     period: 'Nov 2020 – May 2022',
-    points: ['Active Directory administration and MuleSoft support.'],
+    points: [
+      'Administered Active Directory Domain Services and supported MuleSoft integrations.',
+      'Resolved more than 120 requests a day, including access provisioning, password resets and server patching.',
+      'Kept 14 stakeholders informed with weekly PowerPoint updates, and documented all critical activities.',
+    ],
   },
 ];
 

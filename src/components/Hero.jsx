@@ -7,37 +7,36 @@ export default function Hero() {
 
   return (
     <section className="hero">
-      <div className="container hero-grid">
-        <div>
-          <p className="eyebrow">{profile.location}</p>
-          <h1>
-            {profile.name}
-            <span className="headline">{profile.headline}</span>
-          </h1>
-          <p className="lede">{profile.tagline}</p>
-          <div className="btn-row">
-            <button className="btn primary" onClick={() => scrollToSection('projects')}>
-              View projects
-            </button>
-            {profile.resume && (
-              <a className="btn" href={profile.resume} target="_blank" rel="noreferrer">
-                Download résumé
-              </a>
-            )}
-            {profile.links.github && (
-              <a className="btn ghost" href={profile.links.github} target="_blank" rel="noreferrer">
-                GitHub
-              </a>
-            )}
-          </div>
-        </div>
-        <div className="hero-photo">
+      <div className="container hero-inner">
+        <div className="hex-photo">
           {photoOk ? (
             <img src={profile.photo} alt={profile.name} onError={() => setPhotoOk(false)} />
           ) : (
             <div className="photo-fallback">PG</div>
           )}
-          <div className="contour" aria-hidden="true" />
+        </div>
+        <h1 className="glow">{profile.name}</h1>
+        <p className="roles">
+          {profile.roles.map((r, i) => (
+            <span key={r}>
+              {i > 0 && <span className="sep"> | </span>}
+              {r}
+            </span>
+          ))}
+        </p>
+        <p className="lede">{profile.tagline}</p>
+        <div className="btn-row center">
+          <button className="btn primary" onClick={() => scrollToSection('projects')}>
+            View projects
+          </button>
+          <button className="btn" onClick={() => scrollToSection('skills')}>
+            Technical skills
+          </button>
+          {profile.resume && (
+            <a className="btn" href={profile.resume} target="_blank" rel="noreferrer">
+              Résumé
+            </a>
+          )}
         </div>
       </div>
     </section>

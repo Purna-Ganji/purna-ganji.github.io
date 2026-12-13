@@ -7,7 +7,7 @@ export default function Experience() {
         <h2 className="section-title">Experience</h2>
         <ol className="timeline">
           {experience.map((job) => (
-            <li key={job.role + job.org}>
+            <li key={job.role + job.org} className="panel">
               <div className="tl-head">
                 <div>
                   <h3>

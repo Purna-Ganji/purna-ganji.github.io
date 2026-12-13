@@ -32,11 +32,16 @@ export default function MoreWork() {
                   <span key={t}>{t}</span>
                 ))}
               </div>
-              {(p.links.github || p.links.demo) && (
+              {(p.links.github || p.links.demo || p.links.doc) && (
                 <div className="link-row">
                   {p.links.github && (
                     <a href={p.links.github} target="_blank" rel="noreferrer">
                       Code
+                    </a>
+                  )}
+                  {p.links.doc && (
+                    <a href={p.links.doc} target="_blank" rel="noreferrer">
+                      Report
                     </a>
                   )}
                   {p.links.demo && (
@@ -57,6 +62,13 @@ export default function MoreWork() {
               {g.image && <ProjectImage src={g.image} title={g.title} className="mini-img" />}
               <h3>{g.title}</h3>
               <p>{g.summary}</p>
+              {g.doc && (
+                <div className="link-row">
+                  <a href={g.doc} target="_blank" rel="noreferrer">
+                    Full project
+                  </a>
+                </div>
+              )}
             </article>
           ))}
         </div>

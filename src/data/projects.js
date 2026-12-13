@@ -2,6 +2,7 @@
 // Everything else appears in the filterable "More work" grid.
 // Images go in public/images/projects/ and are referenced as '/images/projects/name.jpg'.
 // Leave a link as '' to hide its button.
+// `doc` is a report or write-up, e.g. a Google Drive share link (Anyone with the link: Viewer).
 
 export const projects = [
   {
@@ -15,9 +16,9 @@ export const projects = [
     problem: 'Up-to-date building footprints are scarce for small coastal communities, which makes flood exposure hard to assess.',
     data: 'High-resolution UAV orthomosaics of Treasure Beach, Jamaica, with hand-labelled building outlines.',
     method: 'Trained a Mask R-CNN instance segmentation model on image tiles, then merged predictions back into georeferenced footprints for analysis in ArcGIS Pro.',
-    result: 'A structure map of the study area, presented as a poster at the Missouri State Interdisciplinary Forum (March 2025).',
+    result: 'The model detected over 85% of the structures in the study area. The resulting structure map was presented as a poster at the Missouri State Interdisciplinary Forum (March 2025).',
     tech: ['Python', 'PyTorch', 'Mask R-CNN', 'ArcGIS Pro', 'Agisoft Metashape'],
-    links: { github: 'https://github.com/Purna-Ganji/AI-Driven-Automated-Structure-Mapping-for-Treasure-Beach-Jamaica.', demo: '', poster: '' },
+    links: { github: 'https://github.com/Purna-Ganji/AI-Driven-Automated-Structure-Mapping-for-Treasure-Beach-Jamaica.', demo: '', doc: 'https://purna-ganji.github.io/AI-Driven-Automated-Structure-Mapping-for-Treasure-Beach-Jamaica./', poster: '' },
   },
   {
     slug: 'explainable-ai-geospatial',
@@ -32,7 +33,7 @@ export const projects = [
     method: 'Applied explanation methods including LIME and SHAP to model outputs and built a dashboard for browsing explanations image by image.',
     result: 'Presented as "Explainable AI for UAV-Based Structure Detection" at the Missouri State Interdisciplinary Forum (March 2026).',
     tech: ['Python', 'PyTorch', 'LIME', 'SHAP', 'Flask'],
-    links: { github: '', demo: '', poster: '' },
+    links: { github: '', demo: '', doc: '', poster: '' },
   },
   {
     slug: 'people-group-explorer',
@@ -47,7 +48,7 @@ export const projects = [
     method: 'Built a React + Vite single-page app with d3-geo projections, filtering and detail panels, deployed on Vercel.',
     result: 'A live, fast-loading interactive map.',
     tech: ['React', 'Vite', 'd3-geo', 'JavaScript', 'Vercel'],
-    links: { github: 'https://github.com/Purna-Ganji/frontier-people-group-explorer', demo: '', poster: '' },
+    links: { github: 'https://github.com/Purna-Ganji/frontier-people-group-explorer', demo: '', doc: '', poster: '' },
   },
   {
     slug: 'neon-plant-diversity',
@@ -62,7 +63,7 @@ export const projects = [
     method: 'Wrote a Python and ArcPy pipeline to clean the data, compute diversity metrics per site and publish the results as hosted layers.',
     result: 'Interactive ArcGIS Online dashboards comparing plant diversity across sites.',
     tech: ['Python', 'ArcPy', 'Pandas', 'ArcGIS Online'],
-    links: { github: '', demo: '', poster: '' },
+    links: { github: '', demo: '', doc: '', poster: '' },
   },
   {
     slug: 'vineyard-uav-acquisition',
@@ -73,7 +74,7 @@ export const projects = [
     image: '/images/projects/vineyard-uav.png',
     summary: 'Flight planning, data capture and post-flight processing with a 7-band multispectral camera and LiDAR over vineyard rows and walnut trees.',
     tech: ['DJI Terra', 'Agisoft Metashape', 'ArcGIS Pro'],
-    links: { github: '', demo: '' },
+    links: { github: '', demo: '', doc: '' },
   },
   {
     slug: 'sentinel-landcover',
@@ -84,7 +85,7 @@ export const projects = [
     image: '/images/projects/sentinel-landcover.jpg',
     summary: 'SVM land-cover classification on Sentinel-2 scenes, evaluated with a confusion matrix, plus change detection between dates.',
     tech: ['Python', 'scikit-learn', 'ENVI', 'Google Earth Engine'],
-    links: { github: '', demo: '' },
+    links: { github: '', demo: '', doc: '' },
   },
   {
     slug: 'solar-infrastructure-map',
@@ -95,7 +96,7 @@ export const projects = [
     image: '/images/maps/usa-solar.jpg',
     summary: 'National map of solar production capacity and room for growth, combining CAD drawings and survey data in ArcGIS Pro (GEO 668 final project).',
     tech: ['ArcGIS Pro', 'AutoCAD'],
-    links: { github: '', demo: '' },
+    links: { github: '', demo: '', doc: '' },
   },
   {
     slug: 'scl-to-envi',
@@ -106,7 +107,7 @@ export const projects = [
     image: '/images/projects/scl-to-envi.png',
     summary: 'A script that converts Sentinel-2 Scene Classification Layer GeoTIFFs into ENVI format for downstream processing.',
     tech: ['Python', 'GDAL'],
-    links: { github: 'https://github.com/Purna-Ganji/Sentinel-2-Scene-Classification-SCL-RGB-TIFF-into-an-ENVI-classification-file', demo: '' },
+    links: { github: 'https://github.com/Purna-Ganji/Sentinel-2-Scene-Classification-SCL-RGB-TIFF-into-an-ENVI-classification-file', demo: '', doc: '' },
   },
   {
     slug: 'xai-notebooks',
@@ -117,7 +118,7 @@ export const projects = [
     image: '/images/projects/xai-notebooks.webp',
     summary: 'Notebooks comparing LIME and SHAP explanations on tabular and image models.',
     tech: ['Python', 'Jupyter', 'LIME', 'SHAP'],
-    links: { github: 'https://github.com/Purna-Ganji/Explainable-AI', demo: '' },
+    links: { github: 'https://github.com/Purna-Ganji/Explainable-AI', demo: '', doc: '' },
   },
   {
     slug: 'telecom-churn',
@@ -128,7 +129,7 @@ export const projects = [
     image: '/images/projects/telecom-churn.jpg',
     summary: 'Random Forest model predicting customer churn on 100,000 records.',
     tech: ['Python', 'scikit-learn', 'Pandas'],
-    links: { github: 'https://github.com/Purna-Ganji/Customer-Churn-Prediction-in-Telecom---Data-Analytics', demo: '' },
+    links: { github: 'https://github.com/Purna-Ganji/Customer-Churn-Prediction-in-Telecom---Data-Analytics', demo: '', doc: '' },
   },
   {
     slug: 'tic-tac-toe-ai',
@@ -139,7 +140,7 @@ export const projects = [
     image: '/images/projects/tic-tac-toe.png',
     summary: 'A Python game with a computer opponent that searches the move tree.',
     tech: ['Python'],
-    links: { github: 'https://github.com/Purna-Ganji/Python_Applications/blob/main/tic_tac_toe_gui.py', demo: '' },
+    links: { github: 'https://github.com/Purna-Ganji/Python_Applications/blob/main/tic_tac_toe_gui.py', demo: '', doc: '' },
   },
   {
     slug: 'socket-loan-calculator',
@@ -150,16 +151,16 @@ export const projects = [
     image: '/images/projects/socket-loan-calculator.png',
     summary: 'Client–server loan calculator implemented over both TCP and UDP sockets.',
     tech: ['Python', 'Sockets'],
-    links: { github: 'https://github.com/Purna-Ganji/Computer_Networks/tree/main/Socket-Client-Server-Loan-Calculator', demo: '' },
+    links: { github: 'https://github.com/Purna-Ganji/Computer_Networks/tree/main/Socket-Client-Server-Loan-Calculator', demo: '', doc: '' },
   },
 ];
 
 // GIS landscape analysis projects (Minnesota and Missouri)
 export const gisProjects = [
-  { title: 'E. coli-Vulnerable Conservation Lands', summary: 'Suitability overlay identifying conservation lands most exposed to E. coli contamination.', image: '/images/maps/gis-vulnerable-lands.png' },
-  { title: 'Precipitation Interpolation', summary: 'Comparing interpolation methods to build continuous precipitation surfaces from station data.', image: '/images/maps/gis-precipitation-interpolation.jpg' },
-  { title: 'Viewshed Analysis', summary: 'Visibility analysis from elevation data to find what can be seen from chosen observation points.', image: '/images/maps/gis-viewsheds.jpg' },
-  { title: 'Watershed Delineation', summary: 'Flow direction, accumulation and stream networks derived from a DEM to delineate watersheds.', image: '/images/maps/gis-watershed-delineation.jpg' },
+  { title: 'E. coli-Vulnerable Conservation Lands', summary: 'Suitability overlay identifying conservation lands most exposed to E. coli contamination.', image: '/images/maps/gis-vulnerable-lands.png', doc: '' },
+  { title: 'Precipitation Interpolation', summary: 'Comparing interpolation methods to build continuous precipitation surfaces from station data.', image: '/images/maps/gis-precipitation-interpolation.jpg', doc: '' },
+  { title: 'Viewshed Analysis', summary: 'Visibility analysis from elevation data to find what can be seen from chosen observation points.', image: '/images/maps/gis-viewsheds.jpg', doc: '' },
+  { title: 'Watershed Delineation', summary: 'Flow direction, accumulation and stream networks derived from a DEM to delineate watersheds.', image: '/images/maps/gis-watershed-delineation.jpg', doc: '' },
 ];
 
 // Cartography gallery. Add one entry per map image in public/images/maps/.
