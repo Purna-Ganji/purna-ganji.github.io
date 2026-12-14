@@ -8,18 +8,24 @@ export const experience = [
     period: 'Jul 2026 – Present',
     current: true,
     points: [
-      'Supervise day-to-day IT operations for a university-associated site.',
+      'Coordinate daily IT operations and end-user support, resolving hardware, software, Windows, printer, peripheral, account-access and network-connectivity issues.',
+      'Prepare laptops and desktops for new employees: operating-system installs and resets, required software, and full system and application updates.',
+      'Service hardware, including safely removing and handling SSDs, RAM and other internal components during repair, replacement, decommissioning and asset management.',
+      'Diagnose incidents across Windows devices, applications, network-connected devices, printers and scanners, escalating infrastructure issues when needed.',
+      'Run workstation deployment and lifecycle work: setup, software installation, updates, peripheral configuration, quality checks and end-user readiness.',
+      'Install, relocate and troubleshoot printers, workstations, displays and docking stations.',
+      'Maintain IT asset, device and troubleshooting documentation, and prioritize incidents with technical teams and stakeholders to restore service quickly.',
     ],
   },
   {
-    role: 'Remote Research Intern',
-    org: 'Lincoln Centre for Autonomous Systems (L-CAS)',
+    role: 'Research Intern',
+    org: 'Lincoln Centre for Autonomous Systems (L-CAS), University of Lincoln',
     place: 'Remote',
     period: 'Sep 2026 – Present',
     current: true,
     points: [
-      'Multi-season vineyard mapping from UAV RGB imagery captured at three altitudes across three seasons.',
-      'Training YOLO11 segmentation models to localise vine trunks and testing multi-frame tracking to recover missed detections.',
+      'Delivered a 709-triplet vineyard dataset (512 train / 54 val / 143 test) from 855 UAV frames across three seasons and three flight altitudes, with leakage-reduced Python data pipelines and validated labels, metadata and temporal alignment.',
+      'Established a YOLO11n-seg trunk-segmentation baseline for multi-season vineyard mapping by training and evaluating Ultralytics models on high-resolution UAV RGB imagery.',
     ],
   },
   {
@@ -28,12 +34,14 @@ export const experience = [
     place: 'Springfield, MO',
     period: 'Nov 2024 – May 2026',
     points: [
-      'Research assistant to Dr. Toby Dogwiler, School of Earth, Environment and Sustainability.',
-      'AI-driven structure mapping for flood-risk assessment: built a Mask R-CNN deep learning model that detected over 85% of buildings in UAV imagery of Treasure Beach, Jamaica.',
-      'Planned and flew UAV missions with multispectral, thermal and LiDAR sensors over vineyards and walnut orchards at the Fruit Experiment Station, Mountain Grove; handled flight logs, batteries, firmware and pre-flight checks.',
-      'Processed imagery and point clouds in DJI Terra and Agisoft Metashape Professional into orthomosaics, 3D surface models and point clouds, then analysed them in ArcGIS Pro.',
-      'Conducted spatial data analysis for environmental-sustainability research; digitized maps and plans, and managed spatial data in ArcGIS and Excel.',
-      'Produced custom maps for ad-hoc faculty requests and presented findings to faculty in PowerPoint.',
+      'Built PyTorch Mask R-CNN models for building extraction from UAV imagery; the Treasure Beach, Jamaica model reached 0.87 mAP and detected 1,107 of 1,300 structures (85%). Also worked on object detection and semantic segmentation with ArcGIS deep-learning tools.',
+      'Benchmarked four explainable-AI methods, including LIME, RISE and Occlusion, on Mask R-CNN models and built a Dash/Plotly dashboard so analysts could inspect saliency maps and segmentation overlays.',
+      'Executed UAV multispectral, thermal (IR) and LiDAR missions over walnut orchards and vineyard rows at the Fruit Experiment Station, Mountain Grove, with GPS/GNSS, RTK and ground control points, flight logs and pre-flight checks.',
+      'Processed drone imagery and LiDAR in Agisoft Metashape and DJI Terra into orthomosaics, point clouds, DEM/DSM/DTM and contour surfaces; cleaned and classified point clouds for terrain analysis and 3D modelling.',
+      'Ran NDVI, canopy, thermal-band and spectral-feature workflows for crop-health, flood-risk and land-surface monitoring, using ArcGIS Pro with the Spatial Analyst and Image Analyst extensions.',
+      'Supported watershed delineation, hydrologic conditioning, flood-risk modelling and viewshed analysis from LiDAR-derived terrain models.',
+      'Improved geospatial data-processing efficiency by 30% with Python, ArcPy and pandas pipelines for raster and vector preparation, validation and QA/QC.',
+      'Published interactive maps and dashboards through ArcGIS Online, Experience Builder, Field Maps and Survey123, and presented results in reports, posters and GIS web apps for Dr. Toby Dogwiler and collaborating researchers.',
     ],
   },
   {
@@ -42,11 +50,10 @@ export const experience = [
     place: 'Springfield, MO',
     period: 'Feb 2025 – Aug 2025',
     points: [
-      'Resolved 98% of support tickets on first contact for students, faculty and staff by phone, live chat and in person.',
+      'Improved issue-resolution time by 30% and resolved 98% of support tickets on first contact, troubleshooting Windows systems, applications, hardware and network connectivity by phone, live chat and in person.',
       'Kept User Support\'s open-access computer labs and call center running day to day.',
-      'Troubleshot software, university systems, computers, mobile devices, peripherals, network connections and printers.',
       'Deployed and configured computers with the required software and security updates for classroom and administrative use.',
-      'Documented every support interaction in the work management system and wrote technical documentation, handling sensitive university data confidentially.',
+      'Documented every resolution in TeamDynamix and wrote technical documentation, handling sensitive university data confidentially.',
     ],
   },
   {
@@ -55,10 +62,10 @@ export const experience = [
     place: 'India',
     period: 'Jul 2022 – May 2024',
     points: [
+      'Improved enterprise data interoperability by 40% by developing SQL/MySQL queries, API integrations and data-validation workflows.',
       'Designed and developed RAML-based APIs on MuleSoft Anypoint Platform and built Mule flows integrating data from multiple sources.',
-      'Handled client communication and technical queries directly.',
-      'Contributed to special IT projects: system updates, hardware installations and process improvements.',
-      'Presented weekly progress reports to stakeholders and documented all support work in the IT work management system.',
+      'Supported server commissioning and decommissioning, server updates, network activities and remote desktop support.',
+      'Handled client communication and technical queries, and presented weekly progress reports to stakeholders.',
     ],
   },
   {
@@ -67,19 +74,19 @@ export const experience = [
     place: 'India',
     period: 'Nov 2020 – May 2022',
     points: [
-      'Administered Active Directory Domain Services and supported MuleSoft integrations.',
-      'Resolved more than 120 requests a day, including access provisioning, password resets and server patching.',
-      'Kept 14 stakeholders informed with weekly PowerPoint updates, and documented all critical activities.',
+      'Resolved 120+ service requests a day across application, server, database and access issues, including access provisioning and password resets.',
+      'Administered Active Directory Domain Services; supported server commissioning and decommissioning, server patching and updates, network activities and remote desktop support.',
+      'Delivered weekly status reports to 14 stakeholders and documented all critical activities.',
     ],
   },
 ];
 
 export const education = [
   {
-    degree: 'M.S., Natural and Applied Sciences',
+    degree: 'M.S., Natural and Applied Sciences (Computer Science & GIS)',
     org: 'Missouri State University',
     period: 'Aug 2024 – May 2026',
-    detail: 'Interdisciplinary degree spanning computer science, GIS, AI and data science · GPA 3.69 / 4.00 · Graduate certificates in Data Science and Geospatial Sciences',
+    detail: 'GPA 3.69 / 4.00 · Graduate certificates in Geospatial Sciences and Data Science',
   },
   {
     degree: 'B.Tech., Computer Science and Engineering',

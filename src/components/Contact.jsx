@@ -9,8 +9,8 @@ export default function Contact() {
           <div>
             <h2 className="section-title">Contact</h2>
             <p className="contact-copy">
-              I'm interested in GIS, remote sensing, GeoAI and IT roles where careful spatial analysis, reliable systems and
-              useful AI meet. References are available on request.
+              I'm interested in data science and analytics, geospatial and remote sensing analytics, and AI/ML roles that value
+              responsible data practices. References are available on request.
             </p>
             <ul className="contact-list">
               <li>

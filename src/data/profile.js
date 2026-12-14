@@ -3,14 +3,14 @@
 
 export const profile = {
   name: 'Purna Ganji',
-  kicker: 'Springfield, Missouri · GIS, GeoAI & IT',
-  headline: 'GIS analyst and GeoAI researcher turning drone and satellite imagery into maps and models',
+  kicker: 'Springfield, Missouri · Geospatial data science',
+  headline: 'Geospatial data scientist: GIS, remote sensing and AI/ML',
   intro:
-    "I'm a Missouri State M.S. graduate in Natural and Applied Sciences. I've flown multispectral, thermal and LiDAR drone missions, trained a Mask R-CNN model that detected over 85% of buildings in flood-prone Treasure Beach, Jamaica, and resolved 98% of IT support tickets on first contact.",
+    "I turn drone and satellite imagery into maps, models and dashboards. Two years of agricultural and flood-risk remote sensing research: UAV multispectral, thermal and LiDAR missions, Sentinel-2 analysis, and a Mask R-CNN model that reached 0.87 mAP and found 1,107 of 1,300 buildings in flood-prone Treasure Beach, Jamaica.",
   quickFacts: [
-    ['Education', 'M.S., Natural & Applied Sciences · Missouri State · 2026'],
-    ['Featured work', 'Treasure Beach structure mapping · Vineyard UAV mapping'],
-    ['Primary tools', 'ArcGIS Pro, Python, PyTorch, Agisoft Metashape'],
+    ['Education', 'M.S., Natural & Applied Sciences (Computer Science & GIS) · Missouri State · 2026'],
+    ['Featured work', 'Treasure Beach structure mapping · Explainable AI for UAV detection'],
+    ['Primary tools', 'Python, PyTorch, ArcGIS Pro, Google Earth Engine, Agisoft Metashape'],
   ],
   location: 'Springfield, Missouri',
   photo: '/images/profile.jpg',
@@ -21,16 +21,16 @@ export const profile = {
     linkedin: 'https://www.linkedin.com/in/purna-ganji-949138365',
   },
   about: [
-    { title: 'GIS', text: 'I hold an M.S. in Natural and Applied Sciences from Missouri State University, an interdisciplinary degree spanning computer science, GIS, AI and data science, with graduate certificates in Data Science and Geospatial Sciences. I work in ArcGIS Pro, ArcGIS Online and ArcPy: spatial analysis, interpolation, viewshed and watershed modelling, geodatabase management, georeferencing and digitizing, and thematic cartography from choropleths and bivariate maps to cartograms and flow maps.' },
-    { title: 'Remote sensing, AI & deep learning', text: 'As a Graduate Research Assistant in the SEES Lab, I planned and flew UAV missions with multispectral, thermal and LiDAR sensors, processed the data into orthomosaics and point clouds, and built deep learning models on the results. My Mask R-CNN model mapped buildings in flood-prone Treasure Beach, Jamaica, from drone imagery and detected over 85% of structures. I added LIME and SHAP explanations to make those models easier to trust, classified Sentinel-2 land cover with SVMs, and now train YOLO11 segmentation models for vineyard mapping as a remote research intern with the Lincoln Centre for Autonomous Systems (L-CAS).' },
-    { title: 'IT & systems', text: 'I bring more than four years of IT and systems experience. At Tata Consultancy Services and Amaravathi Software Innovations I administered Active Directory and built MuleSoft APIs. As an IT Technician at Missouri State I resolved 98% of support tickets on first contact. Today I lead IT operations for Compass Group in Springfield. That background shows in how I build pipelines and tools that other people can actually run.' },
+    { title: 'Geospatial & remote sensing', text: 'B.Tech. in Computer Science and an M.S. in Natural and Applied Sciences (Computer Science & GIS) from Missouri State, with graduate certificates in Geospatial Sciences and Data Science. I fly UAV multispectral, thermal and LiDAR missions, process them into orthomosaics, point clouds and DEM/DSM/DTM terrain models, and analyse Sentinel-2 and Landsat imagery in Google Earth Engine, ENVI and ArcGIS Pro: NDVI, change detection, watershed and flood-risk modelling, viewshed analysis and thematic cartography.' },
+    { title: 'AI/ML & data science', text: 'I build deep learning models for aerial imagery: Mask R-CNN instance segmentation, YOLO11 segmentation, object detection and supervised classification, with explainable-AI methods such as LIME, SHAP, RISE and Occlusion so analysts can see why a model decided what it did. I write Python, ArcPy, pandas and SQL pipelines for data preparation and QA/QC, and build Dash/Plotly, React and ArcGIS dashboards that make results easy to explore.' },
+    { title: 'Systems & IT', text: 'Four-plus years in systems engineering and IT: Active Directory administration, access provisioning, server commissioning, decommissioning and patching, network work and remote desktop support at Tata Consultancy Services and Amaravathi Software Innovations, then IT support at Missouri State and IT operations at Compass Group. I work well in teams, communicate clearly, and lead when it helps the work.' },
   ],
   // Headline numbers, shown as a strip under About. Only real, checkable figures.
   highlights: [
-    { value: '85%+', label: 'of structures detected by the Treasure Beach Mask R-CNN model' },
-    { value: '98%', label: 'of IT support tickets resolved on first contact at Missouri State' },
-    { value: '120+', label: 'service requests handled daily at Tata Consultancy Services' },
-    { value: '16', label: 'thematic maps in the cartography gallery' },
+    { value: '0.87 mAP', label: 'Mask R-CNN building detection; 1,107 of 1,300 structures found in Treasure Beach, Jamaica' },
+    { value: '86.0%', label: 'overall accuracy for SVM land-cover classification of Sentinel-2 imagery' },
+    { value: '709', label: 'image triplets in the multi-season vineyard dataset delivered at L-CAS' },
+    { value: '30%', label: 'faster geospatial data processing from Python, ArcPy and pandas pipelines' },
   ],
   // Social honeycomb in the Contact section. Icons live in public/icons/.
   social: [

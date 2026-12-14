@@ -109,7 +109,6 @@ main:focus { outline: none; }
 /* Projects */
 .project-grid { display: grid; gap: 18px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .primary-grid { align-items: start; }
-.primary-grid .project-card:nth-child(3) { grid-column: 1 / -1; grid-template-columns: minmax(240px, 0.75fr) minmax(0, 1.25fr); align-items: start; }
 .project-card { display: grid; gap: 16px; padding: 22px; transition: transform 260ms ease, border-color 260ms ease, background 260ms ease; }
 .project-card:hover { transform: translateY(-3px); border-color: rgb(15 106 120 / 0.3); background: var(--surface-strong); }
 .project-card--primary { border-color: rgb(15 106 120 / 0.22); border-top: 3px solid var(--accent); }
@@ -240,7 +239,6 @@ main:focus { outline: none; }
 @media (max-width: 960px) {
   .hero-grid, .contact-card, .edu-grid { grid-template-columns: minmax(0, 1fr); }
   .focus-grid { grid-template-columns: minmax(0, 1fr); }
-  .primary-grid .project-card:nth-child(3) { grid-template-columns: minmax(0, 1fr); }
   .menu-btn { display: block; }
   .nav-links {
     display: none; position: absolute; top: calc(100% + 8px); left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0;
