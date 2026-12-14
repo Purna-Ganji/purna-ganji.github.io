@@ -48,7 +48,7 @@ export const projects = [
     method: 'Benchmarked four explanation methods, including LIME, RISE and Occlusion, on two Mask R-CNN (ResNet-152) models across 30+ UAV chips, scoring them by deletion AUC, SSIM, Spearman correlation and runtime. Built a Dash/Plotly dashboard with saliency maps, segmentation overlays, ROI filtering and superpixel inspection.',
     result: 'Presented as "Explainable AI for UAV-Based Structure Detection" at the Missouri State Interdisciplinary Forum (March 2026).',
     tech: ['Python', 'PyTorch', 'Rasterio', 'Dash', 'Plotly', 'LIME', 'RISE', 'Occlusion'],
-    links: { github: '', demo: '', doc: '', poster: '' },
+    links: { github: '', demo: '', doc: 'https://livemissouristate-my.sharepoint.com/:b:/g/personal/pg84s_login_missouristate_edu/IQA_laDcoSJcT7nPAxVSE5P3AaiPu0VNYzjB9EUGpUoQ8Fw?e=aiL5Te', poster: '' },
   },
   {
     slug: 'people-group-explorer',
@@ -112,7 +112,7 @@ export const projects = [
     image: '/images/projects/sentinel-landcover.jpg',
     summary: 'SVM land-cover classification of Sentinel-2 imagery (86.0% overall accuracy) with three-date change detection.',
     tech: ['Python', 'ENVI', 'Sentinel-2', 'SVM', 'NDVI'],
-    links: { github: '', demo: '', doc: '' },
+    links: { github: '', demo: '', doc: 'https://livemissouristate-my.sharepoint.com/:b:/g/personal/pg84s_login_missouristate_edu/EQxn0fbc-pNFuGQysVVW3qABNUbl0BNSX8mscBD2f4Acfg?e=bGgak0' },
   },
   {
     slug: 'solar-infrastructure-map',
@@ -150,8 +150,8 @@ export const projects = [
     period: '2024',
     tags: ['Data Science'],
     image: '/images/projects/telecom-churn.jpg',
-    summary: 'Random Forest model predicting customer churn on 100,000 records.',
-    tech: ['Python', 'scikit-learn', 'Pandas'],
+    summary: 'Random Forest churn prediction on 100,000 telecom customer records, comparing scikit-learn with distributed PySpark ML (62.1% vs 58.8% accuracy) and running speed-up, size-up and scale-up tests: 4 cores cut Spark training time from 39.8 s to 24.4 s.',
+    tech: ['Python', 'PySpark', 'Spark ML', 'scikit-learn', 'Pandas'],
     links: { github: 'https://github.com/Purna-Ganji/Customer-Churn-Prediction-in-Telecom---Data-Analytics', demo: '', doc: '' },
   },
   {

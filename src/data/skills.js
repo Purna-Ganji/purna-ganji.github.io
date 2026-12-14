@@ -73,6 +73,7 @@ export const skills = [
       i('Flask', 'flask.svg', '#5a5a5a'),
       i('Pandas', 'pandas.svg', '#150458'),
       i('NumPy', 'numpy.svg', '#4d77cf'),
+      t('PySpark'),
       t('SciPy'),
       t('Rasterio'),
       t('scikit-image'),
