@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NEON Plant Diversity Analysis — Purna Ganji</title>
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:400,600,700,800" rel="stylesheet">
+  <link rel="stylesheet" href="report.css">
+</head>
+<body>
+<nav class="top"><div class="wrap">
+  <a class="back" href="../index.html#projects">← Portfolio</a>
+  <a href="#problem">Problem</a><a href="#data">Data</a><a href="#pipeline">Pipeline</a><a href="#dashboard">Dashboard</a>
+</div></nav>
+
+<div class="wrap">
+  <header class="hero">
+    <p class="kicker">GIS &amp; data science project · February 2026</p>
+    <h1>NEON Plant Diversity Analysis</h1>
+    <p class="lede">An automated Python/ArcPy pipeline that turns National Ecological Observatory Network (NEON) plant field surveys from
+      California sites into analysis-ready GIS layers, explored through interactive ArcGIS dashboards.</p>
+    <div class="stats">
+      <div class="stat"><b>5-stage</b><span>Python / ArcPy processing pipeline</span></div>
+      <div class="stat"><b>40% less</b><span>manual processing effort</span></div>
+      <div class="stat"><b>50,000+</b><span>records explorable in ArcGIS dashboards</span></div>
+    </div>
+  </header>
+
+  <section id="problem">
+    <h2>The problem</h2>
+    <p>NEON’s plant presence data is rich, but summarizing it by site by hand is slow and hard to repeat. The goal was a repeatable workflow
+      that prepares the field data for spatial analysis and makes plant diversity across sites easy to explore.</p>
+  </section>
+
+  <section id="data">
+    <h2>Data</h2>
+    <p>NEON plant presence and percent-cover field surveys from multiple California sites. NEON is a continental-scale ecological monitoring
+      program funded by the U.S. National Science Foundation.</p>
+  </section>
+
+  <section id="pipeline">
+    <h2>Processing pipeline</h2>
+    <p>I wrote a 5-stage Python and ArcPy pipeline to replace manual GIS steps. Across its stages it:</p>
+    <ul>
+      <li>cleans the raw field records,</li>
+      <li>reprojects the data into a common coordinate system,</li>
+      <li>clips it to the study sites,</li>
+      <li>transforms it and computes diversity metrics per site, and</li>
+      <li>publishes the results to ArcGIS Online as hosted layers.</li>
+    </ul>
+    <p>Running these steps as one scripted pipeline cut manual processing effort by about 40% and makes the analysis repeatable.</p>
+  </section>
+
+  <section id="dashboard">
+    <h2>Interactive dashboard</h2>
+    <p>The published layers feed ArcGIS dashboards covering more than 50,000 records across the California sites, so plant diversity can be
+      compared and filtered by site without re-running any analysis.</p>
+    <a class="btn" href="https://www.arcgis.com/apps/dashboards/8c68f52a9f4e4c4a912784823572a1ee" target="_blank" rel="noopener">Open the ArcGIS dashboard ↗</a>
+  </section>
+
+  <section id="tools">
+    <h2>Tools</h2>
+    <ul class="tags"><li>Python</li><li>ArcPy</li><li>pandas</li><li>ArcGIS Pro</li><li>ArcGIS Online</li><li>ArcGIS Dashboards</li></ul>
+  </section>
+</div>
+<footer>© 2026 Purna Ganji · <a href="../index.html">Back to portfolio</a></footer>
+</body>
+</html>
