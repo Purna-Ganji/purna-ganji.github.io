@@ -351,3 +351,10 @@ nav ul li a:hover  {
 @media (max-width: 600px) {
   body { padding-top: calc(var(--header-h) + 8px); }
 }
+
+/* Keep 10 nav links on one line: no mid-label wrapping, tighter spacing */
+nav ul li a { white-space: nowrap; }
+@media (min-width: 481px) and (max-width: 1500px) {
+  nav ul { gap: clamp(6px, 1vw, 30px); }
+  nav ul li a { padding: 8px clamp(8px, 0.9vw, 16px); font-size: clamp(0.8rem, 1vw, 1rem); }
+}

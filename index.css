@@ -757,3 +757,15 @@ section {
   .honeycomb-cell__title--sm { font-size: 1.3em; word-break: normal; }
   .honeycomb-cell__title--sm > small { font-size: 0.7em; }
 }
+
+/* Current roles under the hero title: one role per line */
+.hero-role { margin: 4px 0; white-space: nowrap; }
+@media (max-width: 600px) { .hero-role { white-space: normal; } }
+
+/* Fit the skills / references grids to the screen instead of overflowing it */
+@media (min-width: 769px) {
+  .grid-three-columns, .grid-three-rows {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 560px), 1fr));
+    grid-template-rows: none;
+  }
+}
