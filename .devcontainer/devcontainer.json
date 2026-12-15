@@ -1,0 +1,20 @@
+{
+  "name": "Portfolio (React + Vite)",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+  "postCreateCommand": "npm install",
+  "postAttachCommand": {
+    "preview": "npm run dev -- --host"
+  },
+  "forwardPorts": [5173],
+  "portsAttributes": {
+    "5173": {
+      "label": "Portfolio preview",
+      "onAutoForward": "openPreview"
+    }
+  },
+  "customizations": {
+    "codespaces": {
+      "openFiles": ["src/data/profile.js", "src/data/projects.js", "src/data/experience.js"]
+    }
+  }
+}
