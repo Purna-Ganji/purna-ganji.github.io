@@ -58,9 +58,11 @@
                 <p><b>What I’m doing now — two current positions:</b></p>
                 <ul>
                     <li><b>Research Intern, Lincoln Centre for Autonomous Systems (L-CAS), University of Lincoln</b> (Remote, Sep 2026 – Present):
-                        I built and delivered a 709-triplet, multi-season vineyard dataset (512 train / 54 val / 143 test) from 855 UAV frames captured across
-                        three seasons and three flight altitudes, using leakage-reduced Python data pipelines with validated labels, metadata and temporal alignment.
-                        I also established a YOLO11n-seg trunk-segmentation baseline for multi-season vineyard mapping on high-resolution UAV RGB imagery.</li>
+                        I train and evaluate <b>YOLO11 instance-segmentation models</b> (Ultralytics) that segment vine trunks in high-resolution UAV RGB imagery,
+                        and built the lab’s <b>YOLO11n-seg baseline for multi-season vineyard mapping</b>. To make that model hold up across seasons and altitudes,
+                        I engineered its training data end to end: a <b>709-triplet dataset from 855 UAV frames</b> covering three seasons and three flight altitudes,
+                        with <b>leakage-reduced train/val/test splits (512 / 54 / 143)</b> so test scores reflect genuinely unseen data, and validated labels,
+                        metadata and temporal alignment in Python pipelines.</li>
                     <li><b>IT Operations Supervisor, Compass Group</b> (Springfield, MO, Jul 2026 – Present):
                         I coordinate day-to-day IT operations and end-user support — Windows, hardware, printers, peripherals, account access and network
                         connectivity — and run workstation deployment and lifecycle work, hardware servicing (SSD/RAM handling, repair, decommissioning)
@@ -214,9 +216,9 @@
         <h3>Lincoln Centre for Autonomous Systems (L-CAS), University of Lincoln</h3>
         <h4>Research Intern <span class="date-range">| September 2026 – Present · Remote</span></h4>
         <ul>
-          <li>Delivered a 709-triplet vineyard dataset (512 train / 54 val / 143 test) from 855 UAV frames across three seasons and three flight altitudes.</li>
-          <li>Built leakage-reduced Python data pipelines and validated labels, metadata and temporal alignment across seasons and altitudes.</li>
-          <li>Established a YOLO11n-seg trunk-segmentation baseline for multi-season vineyard mapping by training and evaluating Ultralytics models on high-resolution UAV RGB imagery.</li>
+          <li>Train and evaluate <strong>Ultralytics YOLO11 instance-segmentation models</strong> to segment vine trunks in high-resolution UAV RGB imagery; built the <strong>YOLO11n-seg baseline</strong> for multi-season vineyard mapping.</li>
+          <li>Engineered the model’s training data: a <strong>709-triplet dataset from 855 UAV frames</strong> across three seasons and three flight altitudes.</li>
+          <li>Designed <strong>leakage-reduced train/val/test splits (512 / 54 / 143)</strong> so evaluation reflects unseen data, and validated labels, metadata and temporal alignment with Python pipelines.</li>
         </ul>
       </div>
     </div>
@@ -534,11 +536,11 @@
       <img class="project-image" src="Photos/PointCloud.png">
     </div>
     <div class="project-title-wrapper">
-      <h1 class="project-title">Multi-Season Vineyard Dataset &amp; YOLO11 Trunk Segmentation — L-CAS</h1>
+      <h1 class="project-title">YOLO11 Vine-Trunk Segmentation from UAV Imagery — L-CAS, University of Lincoln</h1>
     </div>
     <div class="project-desc-wrapper">
       <p class="project-description">
-        A 709-triplet vineyard dataset (512 train / 54 val / 143 test) built from 855 UAV frames across three seasons and three flight altitudes with leakage-reduced Python pipelines, plus a YOLO11n-seg trunk-segmentation baseline on high-resolution UAV RGB imagery.
+        Trained and evaluated Ultralytics YOLO11n-seg instance-segmentation models to segment vine trunks in high-resolution UAV RGB imagery, setting the baseline for multi-season vineyard mapping. Trained on a 709-triplet dataset I built from 855 UAV frames (three seasons, three altitudes) with leakage-reduced 512 / 54 / 143 splits.
       </p>
     </div>
   </div>
