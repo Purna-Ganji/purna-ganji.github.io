@@ -9,12 +9,20 @@ export default function Contact() {
           <div>
             <h2 className="section-title">Contact</h2>
             <p className="contact-copy">
-              I'm interested in data science and analytics, geospatial and remote sensing analytics, and AI/ML roles that value
-              responsible data practices. References are available on request.
+              Let’s build something impactful. Reach out to discuss opportunities or collaborations in GIS, remote sensing and
+              geospatial data science.
             </p>
             <ul className="contact-list">
               <li>
                 <span>Email</span> <a href={`mailto:${profile.email}`}>{profile.email}</a>
+              </li>
+              {profile.phone && (
+                <li>
+                  <span>Phone</span> <a href={`tel:${profile.phone.replace(/[^+\d]/g, '')}`}>{profile.phone}</a>
+                </li>
+              )}
+              <li>
+                <span>Gmail</span> <a href="mailto:gopalpurna651@gmail.com">gopalpurna651@gmail.com</a>
               </li>
               {profile.links.linkedin && (
                 <li>

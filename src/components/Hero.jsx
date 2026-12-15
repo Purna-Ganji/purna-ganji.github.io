@@ -13,6 +13,15 @@ export default function Hero() {
           <p className="kicker">{profile.kicker}</p>
           <h1>{profile.name}</h1>
           <p className="hero-role">{profile.headline}</p>
+          {profile.roles && (
+            <ul className="hero-now">
+              {profile.roles.map((r) => (
+                <li key={r}>
+                  <span className="hex-dot" aria-hidden="true" /> {r}
+                </li>
+              ))}
+            </ul>
+          )}
           <p className="hero-copy">{profile.intro}</p>
           <div className="hero-cta">
             <button className="btn btn-primary" onClick={() => scrollToSection('projects')}>

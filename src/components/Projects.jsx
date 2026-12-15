@@ -7,10 +7,10 @@ const hasCaseStudy = (p) => Boolean(p.problem || p.method || p.result);
 
 function Links({ p }) {
   const report = Boolean(reports[p.slug]);
-  const { github, demo, poster } = p.links;
+  const { github, demo, poster, files } = p.links;
   // An online report replaces the external document link on the card.
   const doc = report ? '' : p.links.doc;
-  if (!github && !demo && !doc && !poster && !report && !hasCaseStudy(p)) return null;
+  if (!github && !demo && !doc && !poster && !files && !report && !hasCaseStudy(p)) return null;
   return (
     <p className="project-links">
       {report ? (
@@ -30,7 +30,12 @@ function Links({ p }) {
       )}
       {demo && (
         <a href={demo} target="_blank" rel="noreferrer">
-          Live demo
+          {demo.includes('arcgis.com') ? 'View dashboard' : 'Live demo'}
+        </a>
+      )}
+      {files && (
+        <a href={files} target="_blank" rel="noreferrer">
+          Project files
         </a>
       )}
       {poster && (

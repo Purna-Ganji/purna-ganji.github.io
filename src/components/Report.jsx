@@ -15,7 +15,7 @@ function Item({ item }) {
 function Flow({ flow }) {
   return (
     <figure className="flow" aria-label={flow.steps.map((s) => s[0]).join(', then ')}>
-      <ol className="flow-steps">
+      <ol className="flow-steps" style={{ '--n': flow.steps.length }}>
         {flow.steps.map(([name, text], i) => (
           <li key={name} className={i === flow.highlight ? 'flow-step key' : 'flow-step'}>
             <strong>{name}</strong>
@@ -32,9 +32,72 @@ function Flow({ flow }) {
   );
 }
 
+// Horizontal bars: one row per item, length relative to the largest value.
+function Bars({ bars }) {
+  const max = Math.max(...bars.items.map(([, v]) => v));
+  const unit = bars.unit || '';
+  return (
+    <ul className="bars" aria-label="Bar chart">
+      {bars.items.map(([label, v]) => (
+        <li key={label} className={label === bars.highlight ? 'hl' : undefined}>
+          <span className="bar-label">{label}</span>
+          <span className="bar-track">
+            <span className="bar-fill" style={{ width: `${(v / max) * 100}%` }} />
+          </span>
+          <span className="bar-value">
+            {v.toLocaleString('en-US')}
+            {unit}
+          </span>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+// Vertical columns for an hour-of-day profile (index = hour).
+function Columns({ columns }) {
+  const { values, highlightFrom, highlightTo, legend } = columns;
+  const max = Math.max(...values);
+  const peak = values.indexOf(max);
+  return (
+    <figure className="columns-chart">
+      <div className="cols" role="img" aria-label={`By hour of day, peaking at ${max} at hour ${peak}`}>
+        {values.map((v, h) => (
+          <div key={h} className="col">
+            <div
+              className={h >= highlightFrom && h <= highlightTo ? 'col-bar hl' : 'col-bar'}
+              style={{ height: `${(v / max) * 100}%` }}
+              title={`${h}:00 · ${v}`}
+            >
+              {h === peak && <span className="col-peak">{v}</span>}
+            </div>
+            <span className="col-x">{h}</span>
+          </div>
+        ))}
+      </div>
+      {legend && (
+        <figcaption className="legend">
+          <i className="hl" /> {legend[0]} <i /> {legend[1]}
+        </figcaption>
+      )}
+    </figure>
+  );
+}
+
 export default function Report({ report }) {
   return (
     <div className="report">
+      {report.stats && (
+        <div className="report-stats">
+          {report.stats.map(([v, l]) => (
+            <div key={v} className="stat glass">
+              <strong>{v}</strong>
+              <span>{l}</span>
+            </div>
+          ))}
+        </div>
+      )}
+
       {report.facts && (
         <dl className="report-facts glass">
           {report.facts.map(([k, v]) => (
@@ -48,11 +111,26 @@ export default function Report({ report }) {
 
       {report.sections.map((s) => {
         const List = s.list?.ordered ? 'ol' : 'ul';
+        const H = s.level === 3 ? 'h3' : 'h2';
         return (
-          <section key={s.heading} className="report-section">
-            <h2>{s.heading}</h2>
+          <section key={s.heading} className={s.level === 3 ? 'report-section sub' : 'report-section'}>
+            <H>{s.heading}</H>
+            {s.image && (
+              <figure className="report-figure">
+                {s.image.zoom ? (
+                  <a href={s.image.src} target="_blank" rel="noreferrer">
+                    <img src={s.image.src} alt={s.image.caption} loading="lazy" />
+                  </a>
+                ) : (
+                  <img src={s.image.src} alt={s.image.caption} loading="lazy" />
+                )}
+                <figcaption>{s.image.caption}</figcaption>
+              </figure>
+            )}
             {s.paragraphs?.map((p) => <p key={p}>{p}</p>)}
             {s.flow && <Flow flow={s.flow} />}
+            {s.bars && <Bars bars={s.bars} />}
+            {s.columns && <Columns columns={s.columns} />}
             {s.list && (
               <List className="report-list">
                 {s.list.items.map((it) => (
@@ -79,6 +157,13 @@ export default function Report({ report }) {
                   </tbody>
                 </table>
               </div>
+            )}
+            {s.pills && (
+              <ul className="pill-list">
+                {s.pills.map((p) => (
+                  <li key={p}>{p}</li>
+                ))}
+              </ul>
             )}
             {s.after && <p>{s.after}</p>}
           </section>

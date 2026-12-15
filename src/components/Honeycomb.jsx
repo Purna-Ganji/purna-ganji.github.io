@@ -38,7 +38,7 @@ export default function Honeycomb({ items, size = 'md' }) {
                 <span>{it.name}</span>
               </>
             );
-            const cls = it.icon ? 'hex' : 'hex text';
+            const cls = (it.icon ? 'hex' : 'hex text') + (it.name.length > 22 ? ' long' : '');
             const style = it.color ? { '--hex-bg': it.color } : undefined;
             const label = it.title || it.name;
             return it.href ? (

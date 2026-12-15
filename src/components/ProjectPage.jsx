@@ -15,7 +15,7 @@ export default function ProjectPage({ project }) {
   const report = reports[project.slug];
   const idx = featured.findIndex((p) => p.slug === project.slug);
   const next = idx >= 0 ? featured[(idx + 1) % featured.length] : null;
-  const { github, demo, doc, poster } = project.links;
+  const { github, demo, doc, poster, files } = project.links;
 
   return (
     <article className="section project-page">
@@ -35,13 +35,13 @@ export default function ProjectPage({ project }) {
           {project.period}
           {project.context && ` · ${project.context}`}
         </p>
-        <p className="lede">{project.summary}</p>
+        <p className="lede">{report?.lede || project.summary}</p>
 
-        {(github || demo || doc || poster) && (
+        {(github || demo || doc || poster || files) && (
           <div className="btn-row">
             {demo && (
               <a className="btn btn-primary" href={demo} target="_blank" rel="noreferrer">
-                Live demo
+                {demo.includes('arcgis.com') ? 'Open dashboard' : 'Live demo'}
               </a>
             )}
             {github && (
@@ -54,6 +54,11 @@ export default function ProjectPage({ project }) {
                 {report ? 'Full document' : 'Report'}
               </a>
             )}
+            {files && (
+              <a className="btn btn-ghost" href={files} target="_blank" rel="noreferrer">
+                Project files
+              </a>
+            )}
             {poster && (
               <a className="btn btn-ghost" href={poster} target="_blank" rel="noreferrer">
                 Poster (PDF)
@@ -62,7 +67,9 @@ export default function ProjectPage({ project }) {
           </div>
         )}
 
-        <ProjectImage src={project.image} title={project.title} className="hero-img glass" />
+        {!report?.sections.some((x) => x.image) && (
+          <ProjectImage src={project.image} title={project.title} className="hero-img glass" />
+        )}
 
         {report ? (
           <Report report={report} />
@@ -79,8 +86,12 @@ export default function ProjectPage({ project }) {
           </div>
         )}
 
-        <h2 className="sub-title">Tools</h2>
-        <p className="stack">{project.tech.join(' · ')}</p>
+        {!report?.sections.some((x) => x.pills) && (
+          <>
+            <h2 className="sub-title">Tools</h2>
+            <p className="stack">{project.tech.join(' · ')}</p>
+          </>
+        )}
 
         {next && next.slug !== project.slug && (
           <a className="next-card" href={`#/project/${next.slug}`}>

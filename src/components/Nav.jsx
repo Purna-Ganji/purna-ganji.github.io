@@ -2,11 +2,13 @@ import { useEffect, useState } from 'react';
 import { profile } from '../data/profile.js';
 
 const sections = [
-  ['projects', 'Work'],
-  ['maps', 'Maps'],
+  ['about', 'About'],
   ['experience', 'Experience'],
-  ['skills', 'Skills'],
   ['education', 'Education'],
+  ['projects', 'Projects'],
+  ['maps', 'Maps'],
+  ['skills', 'Skills'],
+  ['references', 'References'],
   ['contact', 'Contact'],
 ];
 

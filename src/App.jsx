@@ -10,6 +10,8 @@ import Experience from './components/Experience.jsx';
 import Skills from './components/Skills.jsx';
 import Contact from './components/Contact.jsx';
 import ProjectPage from './components/ProjectPage.jsx';
+import Presentations from './components/Presentations.jsx';
+import References from './components/References.jsx';
 import { projects } from './data/projects.js';
 
 // Hash routing (#/project/slug) keeps project pages working on GitHub Pages,
@@ -45,13 +47,15 @@ export default function App() {
         ) : (
           <>
             <Hero />
-            <Projects />
-            <Results />
-            <Gallery />
             <About />
+            <Results />
             <Experience />
-            <Skills />
             <Education />
+            <Presentations />
+            <Projects />
+            <Gallery />
+            <Skills />
+            <References />
             <Contact />
           </>
         )}
