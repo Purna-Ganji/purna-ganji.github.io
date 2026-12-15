@@ -6,7 +6,7 @@ body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.65 "Mon
 a { color: var(--accent); }
 .top { position: sticky; top: 0; z-index: 10; background: rgba(10,15,28,0.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
 .top .wrap { display: flex; gap: 18px; align-items: center; padding-block: 12px; overflow-x: auto; }
-.top a { text-decoration: none; font-weight: 700; font-size: 14px; white-space: nowrap; }
+.top a { flex: 0 0 auto; text-decoration: none; font-weight: 700; font-size: 14px; white-space: nowrap; }
 .top a.back { color: var(--ink); margin-right: auto; }
 .wrap { max-width: 1040px; margin: 0 auto; padding-inline: 20px; }
 header.hero { padding: 48px 0 28px; }
