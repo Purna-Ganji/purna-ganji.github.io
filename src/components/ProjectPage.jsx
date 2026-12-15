@@ -1,5 +1,7 @@
 import { projects } from '../data/projects.js';
+import { reports } from '../data/reports.js';
 import ProjectImage from './ProjectImage.jsx';
+import Report from './Report.jsx';
 
 const steps = [
   ['problem', 'The problem'],
@@ -9,7 +11,8 @@ const steps = [
 ];
 
 export default function ProjectPage({ project }) {
-  const featured = projects.filter((p) => p.problem || p.method || p.result);
+  const featured = projects.filter((p) => reports[p.slug] || p.problem || p.method || p.result);
+  const report = reports[project.slug];
   const idx = featured.findIndex((p) => p.slug === project.slug);
   const next = idx >= 0 ? featured[(idx + 1) % featured.length] : null;
   const { github, demo, doc, poster } = project.links;
@@ -48,7 +51,7 @@ export default function ProjectPage({ project }) {
             )}
             {doc && (
               <a className="btn btn-ghost" href={doc} target="_blank" rel="noreferrer">
-                Report
+                {report ? 'Full document' : 'Report'}
               </a>
             )}
             {poster && (
@@ -61,16 +64,20 @@ export default function ProjectPage({ project }) {
 
         <ProjectImage src={project.image} title={project.title} className="hero-img glass" />
 
-        <div className="case-steps">
-          {steps.map(([key, label]) =>
-            project[key] ? (
-              <section key={key} className="case-step">
-                <h2>{label}</h2>
-                <p>{project[key]}</p>
-              </section>
-            ) : null
-          )}
-        </div>
+        {report ? (
+          <Report report={report} />
+        ) : (
+          <div className="case-steps">
+            {steps.map(([key, label]) =>
+              project[key] ? (
+                <section key={key} className="case-step">
+                  <h2>{label}</h2>
+                  <p>{project[key]}</p>
+                </section>
+              ) : null
+            )}
+          </div>
+        )}
 
         <h2 className="sub-title">Tools</h2>
         <p className="stack">{project.tech.join(' · ')}</p>
