@@ -751,3 +751,9 @@ section {
   }
 }
 
+
+/* Smaller title for hexagons with long labels (avoids mid-word breaks) */
+@media (min-width: 481px) {
+  .honeycomb-cell__title--sm { font-size: 1.3em; word-break: normal; }
+  .honeycomb-cell__title--sm > small { font-size: 0.7em; }
+}
