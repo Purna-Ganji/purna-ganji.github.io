@@ -194,9 +194,9 @@
           <li>Fine-tuned and compared three detection model families, <strong>YOLO11, DINOv3 and RT-DETR</strong>, for vine-trunk detection on 855 high-resolution UAV photos with over 22,000 trunk labels across three seasons and three flight altitudes; RT-DETR clearly outperformed the YOLO11 baseline.</li>
           <li>Built a train/validation/test split that keeps overlapping neighbouring photos apart, so evaluation reflects truly unseen images.</li>
           <li>Debugged a failed RT-DETR training run with a small overfit test, tracing it to YOLO-oriented gradient-accumulation and warmup defaults.</li>
-          <li>Showed that standard box metrics understate how well the model places trunks: most “missed” trunks had a prediction centred within 0.3 m.</li>
-          <li>Located canopy-hidden trunks by projecting a GPS survey into each photo with photogrammetry-solved cameras, per-flight six-parameter corrections and per-vine terrain height, cutting median position error by about 70% to <strong>under 10 cm</strong>.</li>
-          <li>Produced <strong>around 17,000 vine position labels</strong> across 285 photos, checked independently against labelled vine rows.</li>
+          <li>Showed that standard box metrics understate how well the model places trunks: in a sample of validation photos, most “missed” trunks had a prediction centred within 0.3 m.</li>
+          <li>Located canopy-hidden trunks by projecting a GPS survey into each photo with photogrammetry-solved cameras, per-flight six-parameter corrections and per-vine terrain height, cutting median position error by about 70%, to <strong>under 10 cm</strong> at the lowest flight altitude.</li>
+          <li>Generated <strong>around 17,000 estimated vine positions</strong> across 285 photos; as a sanity check, most canopy-hidden positions fell inside labelled vine rows, far above chance.</li>
         </ul>
       </div>
     </div>
@@ -534,7 +534,7 @@
     </div>
     <div class="project-desc-wrapper">
       <p class="project-description">
-        Compared YOLO11, DINOv3 and RT-DETR for detecting vine trunks in multi-season drone imagery, and located trunks hidden by canopy by projecting a GPS survey into each photo, reaching under-10 cm accuracy and producing about 17,000 vine position labels.
+        Compared YOLO11, DINOv3 and RT-DETR for detecting vine trunks in multi-season drone imagery, and located trunks hidden by canopy by projecting a GPS survey into each photo, reaching under-10 cm median error at the lowest flight altitude and producing about 17,000 estimated vine positions.
       </p>
     </div>
   </div>

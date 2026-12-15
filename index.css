@@ -769,3 +769,7 @@ section {
     grid-template-rows: none;
   }
 }
+
+/* Only create as many rows as there are cards (was a fixed 3 rows, leaving empty space) */
+.project-grid, .project-four-grid { grid-template-rows: none; grid-auto-rows: 1fr; }
+#presentations .project-grid { grid-template-columns: repeat(2, minmax(0, 460px)); justify-content: center; }
