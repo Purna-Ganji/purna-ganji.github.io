@@ -123,8 +123,8 @@ export const education = [
 ];
 
 export const certificates = [
-  { name: 'Geospatial Sciences', detail: 'GIS, remote sensing, geovisualization and landscape analysis' },
-  { name: 'Data Science', detail: 'Statistics, data analytics, machine learning and deep learning' },
+  { name: 'Geospatial Information Science', detail: 'GIS, Remote Sensing, Geovisualization and landscape analysis' },
+  { name: 'Data Science', detail: ' Data analytics, Explainable AI, Machine learning and Deep learning' },
 ];
 
 export const presentations = [
@@ -148,7 +148,7 @@ export const presentations = [
 
 // Shown under Education.
 export const coursework = [
-  'Deep Learning', 'Remote Sensing', 'Geospatial Sciences', 'Data Science', 'Data Analytics', 'Statistics',
+  'Deep Learning', 'Remote Sensing', 'Geospatial Sciences', 'Data Science', 'Data Analytics', 'Explainable AI',
   'Research Methods', 'Advanced Data Structures', 'Database Management Systems', 'Operating Systems',
   'Computer Networking', 'Web Development',
 ];
