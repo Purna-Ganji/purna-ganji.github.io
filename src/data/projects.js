@@ -112,7 +112,7 @@ export const projects = [
     image: '/images/projects/sentinel-landcover.jpg',
     summary: 'SVM land-cover classification of Sentinel-2 imagery (86.0% overall accuracy) with three-date change detection.',
     tech: ['ENVI', 'Sentinel-2', 'SVM', 'NDVI'],
-    links: { doc: 'https://livemissouristate-my.sharepoint.com/:b:/g/personal/pg84s_login_missouristate_edu/EQxn0fbc-pNFuGQysVVW3qABNUbl0BNSX8mscBD2f4Acfg?e=bGgak0' },
+    links: { paper: '/Reports/Sentinel-2-Land-Cover.html', doc: 'https://livemissouristate-my.sharepoint.com/:b:/g/personal/pg84s_login_missouristate_edu/EQxn0fbc-pNFuGQysVVW3qABNUbl0BNSX8mscBD2f4Acfg?e=bGgak0' },
   },
   {
     slug: 'neon-plant-diversity',
