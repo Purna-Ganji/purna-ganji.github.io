@@ -7,10 +7,10 @@ const hasCaseStudy = (p) => Boolean(p.problem || p.method || p.result);
 
 function Links({ p }) {
   const report = Boolean(reports[p.slug]);
-  const { github, demo, poster, files } = p.links;
+  const { github, demo, poster, files, paper } = p.links;
   // An online report replaces the external document link on the card.
   const doc = report ? '' : p.links.doc;
-  if (!github && !demo && !doc && !poster && !files && !report && !hasCaseStudy(p)) return null;
+  if (!github && !demo && !doc && !poster && !files && !paper && !report && !hasCaseStudy(p)) return null;
   return (
     <p className="project-links">
       {report ? (
@@ -18,6 +18,11 @@ function Links({ p }) {
       ) : (
         hasCaseStudy(p) && <a href={`#/project/${p.slug}`}>Case study</a>
       )}
+      {paper && (
+      <a href={paper} target="_blank" rel="noreferrer">
+        Read report
+      </a>
+    )}
       {github && (
         <a href={github} target="_blank" rel="noreferrer">
           View code
@@ -25,7 +30,7 @@ function Links({ p }) {
       )}
       {doc && (
         <a href={doc} target="_blank" rel="noreferrer">
-          Report
+          {paper ? 'Slides (PDF)' : 'Report'}
         </a>
       )}
       {demo && (
