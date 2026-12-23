@@ -12,6 +12,7 @@ import Contact from './components/Contact.jsx';
 import ProjectPage from './components/ProjectPage.jsx';
 import Presentations from './components/Presentations.jsx';
 import References from './components/References.jsx';
+import GisPage from './components/GisPage.jsx';
 import { projects } from './data/projects.js';
 
 // Hash routing (#/project/slug) keeps project pages working on GitHub Pages,
@@ -21,12 +22,20 @@ function readRoute() {
   return match ? match[1] : null;
 }
 
+// #/gis shows the GIS projects page; #/gis/<id> jumps to one project on it.
+function readGis() {
+  const match = window.location.hash.match(/^#\/gis(?:\/([\w-]+))?/);
+  return match ? { target: match[1] || null } : null;
+}
+
 export default function App() {
   const [slug, setSlug] = useState(readRoute);
+  const [gis, setGis] = useState(readGis);
 
   useEffect(() => {
     const onHash = () => {
       setSlug(readRoute());
+      setGis(readGis());
       window.scrollTo(0, 0);
     };
     window.addEventListener('hashchange', onHash);
@@ -40,10 +49,12 @@ export default function App() {
       <a className="skip-link" href="#main" onClick={(e) => { e.preventDefault(); document.getElementById('main')?.focus(); }}>
         Skip to content
       </a>
-      <Nav onProjectPage={Boolean(project)} />
+      <Nav onProjectPage={Boolean(project || gis)} />
       <main id="main" tabIndex={-1}>
         {project ? (
           <ProjectPage project={project} />
+        ) : gis ? (
+          <GisPage target={gis.target} />
         ) : (
           <>
             <Hero />

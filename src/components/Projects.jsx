@@ -2,7 +2,6 @@ import { useMemo, useState } from 'react';
 import { projects, gisProjects } from '../data/projects.js';
 import { reports } from '../data/reports.js';
 import ProjectImage from './ProjectImage.jsx';
-import Writeup from './Writeup.jsx';
 
 const hasCaseStudy = (p) => Boolean(p.problem || p.method || p.result);
 
@@ -126,25 +125,26 @@ export default function Projects() {
         </div>
         <div className="project-grid gis-grid">
           {gisProjects.map((g) => (
-            <article key={g.title} className="project-card project-card--secondary glass">
-              {g.image && <ProjectImage src={g.image} title={g.title} className="project-img" />}
+            <article key={g.id} className="project-card project-card--secondary glass">
+              {g.image && (
+                <a href={`#/gis/${g.id}`} target="_blank" rel="noreferrer" aria-label={`View project: ${g.title}`}>
+                  <ProjectImage src={g.image} title={g.title} className="project-img" />
+                </a>
+              )}
               <div>
                 {g.meta && <p className="meta">{g.meta}</p>}
                 <h3>{g.title}</h3>
                 <p>{g.summary}</p>
-                {g.sections?.length > 0 && (
-                  <details className="writeup-toggle">
-                    <summary>Read full write-up</summary>
-                    <Writeup sections={g.sections} />
-                  </details>
-                )}
-                {g.doc && (
-                  <p className="project-links">
+                <p className="project-links">
+                  <a href={`#/gis/${g.id}`} target="_blank" rel="noreferrer">
+                    View project ↗
+                  </a>
+                  {g.doc && (
                     <a href={g.doc} target="_blank" rel="noreferrer">
                       Full project
                     </a>
-                  </p>
-                )}
+                  )}
+                </p>
               </div>
             </article>
           ))}
