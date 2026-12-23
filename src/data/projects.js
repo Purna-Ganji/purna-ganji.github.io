@@ -58,7 +58,7 @@ export const projects = [
     image: '/images/projects/vineyard-point-cloud.jpg',
     summary: 'UAV multispectral (7-band), thermal and LiDAR missions over vineyard rows and walnut trees, processed in DJI Terra and Agisoft Metashape into orthomosaics, 3D surface models and point clouds.',
     tech: ['DJI Terra', 'Agisoft Metashape', 'ArcGIS Pro', 'ModelBuilder'],
-    links: { doc: 'https://livemissouristate-my.sharepoint.com/:w:/g/personal/pg84s_login_missouristate_edu/ERrJ-jJybTFIq-eZMaFUcfYBhVIzw_gknQ99lxXXZMpHeg?e=xtE17Y' },
+    links: { paper: '/Reports/Mountain-Grove-Vineyard-UAV.html', doc: 'https://docs.google.com/document/d/1HWyJbBwbCm71KdtesLAoVq1T3_eGlFCU/edit?usp=sharing&ouid=100722199524858702198&rtpof=true&sd=true' },
   },
   {
     slug: 'wichita-auto-theft',
