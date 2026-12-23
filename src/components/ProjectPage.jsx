@@ -15,7 +15,7 @@ export default function ProjectPage({ project }) {
   const report = reports[project.slug];
   const idx = featured.findIndex((p) => p.slug === project.slug);
   const next = idx >= 0 ? featured[(idx + 1) % featured.length] : null;
-  const { github, demo, doc, poster, files } = project.links;
+  const { github, demo, doc, poster, files, paper, docLabel } = project.links;
 
   return (
     <article className="section project-page">
@@ -37,11 +37,16 @@ export default function ProjectPage({ project }) {
         </p>
         <p className="lede">{report?.lede || project.summary}</p>
 
-        {(github || demo || doc || poster || files) && (
+        {(github || demo || doc || poster || files || paper) && (
           <div className="btn-row">
             {demo && (
               <a className="btn btn-primary" href={demo} target="_blank" rel="noreferrer">
                 {demo.includes('arcgis.com') ? 'Open dashboard' : 'Live demo'}
+              </a>
+            )}
+            {paper && (
+              <a className="btn btn-primary" href={paper} target="_blank" rel="noreferrer">
+                Read report
               </a>
             )}
             {github && (
@@ -51,7 +56,7 @@ export default function ProjectPage({ project }) {
             )}
             {doc && (
               <a className="btn btn-ghost" href={doc} target="_blank" rel="noreferrer">
-                {report ? 'Full document' : 'Report'}
+                {docLabel || (report ? 'Full document' : 'Report')}
               </a>
             )}
             {files && (

@@ -58,7 +58,7 @@ export const projects = [
     image: '/images/projects/vineyard-point-cloud.jpg',
     summary: 'UAV multispectral (7-band), thermal and LiDAR missions over vineyard rows and walnut trees, processed in DJI Terra and Agisoft Metashape into orthomosaics, 3D surface models and point clouds.',
     tech: ['DJI Terra', 'Agisoft Metashape', 'ArcGIS Pro', 'ModelBuilder'],
-    links: { paper: '/Reports/Mountain-Grove-Vineyard-UAV.html', doc: 'https://docs.google.com/document/d/1HWyJbBwbCm71KdtesLAoVq1T3_eGlFCU/edit?usp=sharing&ouid=100722199524858702198&rtpof=true&sd=true' },
+    links: { paper: '/Reports/Mountain-Grove-Vineyard-UAV.html', doc: 'https://docs.google.com/document/d/1HWyJbBwbCm71KdtesLAoVq1T3_eGlFCU/edit?usp=sharing&ouid=100722199524858702198&rtpof=true&sd=true', docLabel: 'Original document' },
   },
   {
     slug: 'wichita-auto-theft',
@@ -112,7 +112,7 @@ export const projects = [
     image: '/images/projects/sentinel-landcover.jpg',
     summary: 'SVM land-cover classification of Sentinel-2 imagery (86.0% overall accuracy) with three-date change detection.',
     tech: ['ENVI', 'Sentinel-2', 'SVM', 'NDVI'],
-    links: { paper: '/Reports/Sentinel-2-Land-Cover.html', doc: 'https://livemissouristate-my.sharepoint.com/:b:/g/personal/pg84s_login_missouristate_edu/EQxn0fbc-pNFuGQysVVW3qABNUbl0BNSX8mscBD2f4Acfg?e=bGgak0' },
+    links: { paper: '/Reports/Sentinel-2-Land-Cover.html', doc: 'https://livemissouristate-my.sharepoint.com/:b:/g/personal/pg84s_login_missouristate_edu/EQxn0fbc-pNFuGQysVVW3qABNUbl0BNSX8mscBD2f4Acfg?e=bGgak0', docLabel: 'Slides (PDF)' },
   },
   {
     slug: 'neon-plant-diversity',
@@ -186,30 +186,6 @@ export const projects = [
   },
 ];
 
-// GIS landscape analysis projects (Minnesota and Missouri)
-export const gisProjects = [
-  { title: 'Assessment of Public Conservation Lands Vulnerable to E. coli-Impaired Streams in Missouri', summary: 'Filtered Missouri’s 303(d) list to rural nonpoint-source streams impaired by E. coli, built a 10 km buffer, merged DNR and Department of Conservation lands, and selected the lands inside the buffer to map conservation areas most at risk of waterborne contamination (GEO 669, ArcGIS Pro).', image: '/images/maps/gis-vulnerable-lands.png', doc: 'https://livemissouristate-my.sharepoint.com/:f:/g/personal/pg84s_login_missouristate_edu/EhDkzcRXjIpNsOKkma8lL4gBHVtnx9fK4_sDUioIfKSQTg?e=4dVSuI' },
-  { title: 'Precipitation Interpolation and Watershed-Based Rainfall Normalization (Minnesota, August 2007)', summary: 'Interpolated rain-gauge totals from the August 18–20, 2007 storm with Ordinary Kriging (exponential semivariogram, 1 km cells), converted the surface to rainfall volume, and used Zonal Statistics to total and normalize rainfall for each Level-07 minor watershed.', image: '/images/maps/gis-precipitation-interpolation.jpg', doc: 'https://livemissouristate-my.sharepoint.com/:f:/g/personal/pg84s_login_missouristate_edu/Er2hcterA8hKpVlTjQDL-XEBg63xJTq7KDYO-fspt8rw7Q?e=nebIZc' },
-  { title: 'Line-of-Sight Viewshed Analysis for Wireless Coverage & Monitoring (Winona County, Minnesota)', summary: 'Ran a geodesic frequency viewshed on a 30 m DEM to test whether flood-monitoring stations could reach at least two 800 MHz towers by line of sight. No station met the two-tower redundancy rule, so the report recommends added towers or repeaters, taller masts or other backhaul.', image: '/images/maps/gis-viewsheds.jpg', doc: 'https://livemissouristate-my.sharepoint.com/:f:/g/personal/pg84s_login_missouristate_edu/EhDkzcRXjIpNsOKkma8lL4gBHVtnx9fK4_sDUioIfKSQTg?e=aIJ0SQ' },
-  { title: 'Garvin Brook Watershed Delineation and Hydrologic Analysis (Minnesota)', summary: 'Conditioned a 3 m LiDAR DEM (Fill), derived D8 flow direction and flow accumulation, snapped the pour point to the main channel and delineated the Garvin Brook watershed, then checked the boundary against hillshade and aerial imagery.', image: '/images/maps/gis-watershed-delineation.jpg', doc: 'https://livemissouristate-my.sharepoint.com/:f:/g/personal/pg84s_login_missouristate_edu/Erp63jie6HRCqHteGalnlC8BLQMPEN8sX0Af90k6EK4iNw?e=8daqpD' },
-];
-
-// Cartography gallery. Add one entry per map image in public/images/maps/.
-export const maps = [
-  { title: 'Spatial & Temporal Evolution of September Air Temperature, China (1854–2014)', image: '/images/maps/china-september-temperature-1854-2014.gif' },
-  { title: 'Bivariate Choropleth: Hispanic Population & Number of Farms (U.S. Counties, 1997)', image: '/images/maps/bivariate-hispanic-farms-us-counties-1997.jpg' },
-  { title: 'Bivariate Map: Hispanic Population & Renter Occupancy Rate (Texas Cities)', image: '/images/maps/bivariate-hispanic-renter-texas.jpg' },
-  { title: 'Interpolated Elevation of Missouri (2010): Kriging Surface & Contours', image: '/images/maps/kriging-contour-missouri.jpg' },
-  { title: 'U.S. Solar Potential and Existing Solar Generation', image: '/images/maps/usa-solar.jpg' },
-  { title: 'California Solar Generation Capacity by County', image: '/images/maps/california-solar.jpg' },
-  { title: 'Gastner–Newman Cartogram of White Population (U.S. States, 2010)', image: '/images/maps/gastner-newman-cartogram.jpg' },
-  { title: 'Flow-Based Contiguous Cartogram of White Population (U.S. States)', image: '/images/maps/flow-based-cartogram.jpg' },
-  { title: 'Prism Cartogram of White Population (U.S. States, 3D)', image: '/images/maps/prism-cartogram-3d.jpg' },
-  { title: 'Dorling Cartogram of White Population (U.S. States)', image: '/images/maps/dorling-cartogram.png' },
-  { title: 'Hexagonal Cartogram vs Choropleth: White Population (U.S. States)', image: '/images/maps/hexagonal-cartogram.jpg' },
-  { title: 'Distribution of Federal Education Tax Dollars (U.S. States, 2024)', image: '/images/maps/education-dollars-flow-2024.jpg' },
-  { title: 'Nonstop Flight Routes to Springfield–Branson Airport (Weekly Flights)', image: '/images/maps/sgf-flights-weekly.jpg' },
-  { title: 'Nonstop Flight Routes to Springfield–Branson Airport (Seats)', image: '/images/maps/sgf-flights-seats.jpg' },
-  { title: 'Health Insurance Estimates & Uncertainty, Florida (ACS 2016–2020)', image: '/images/maps/florida-health-insurance-uncertainty.jpg' },
-  { title: 'Health Insurance Margin-of-Error Bounds, Florida (ACS 2016–2020)', image: '/images/maps/florida-health-insurance-moe.jpg' },
-];
+// GIS projects and the cartography gallery live in their own files.
+export { gisProjects } from './gis.js';
+export { maps } from './cartography.js';

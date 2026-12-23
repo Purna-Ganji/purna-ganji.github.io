@@ -112,7 +112,7 @@ ul.tight li,ol.tight li{margin-bottom:4px}
 <div class="notice"><b>Research status.</b> The deficit-irrigation study this work supports is unpublished. This report describes the research objective and the author&rsquo;s geospatial data acquisition and processing work only. It contains no experimental results, treatment comparisons or research findings.</div>
 
 <div class="cols">
-<p class="abstract"><em>Summary</em>&mdash;<span>This report documents the UAV remote-sensing and GIS work carried out to support research on deficit irrigation of Norton grapevines at the Missouri State University Fruit Experiment Station. A DJI Matrice 300 carrying a MicaSense Altum-PT multispectral sensor, together with a UAV LiDAR scanner, was flown over the vineyard research plots, and ten ground control points were surveyed with RTK GPS. In Agisoft Metashape Professional, 1,461 images were processed into 812 depth maps, a dense point cloud of 108,315,000 points, and a digital elevation model and orthomosaic, both at 2.06&nbsp;cm/pixel. LiDAR data were processed in DJI Terra and organized as full and ground-classified LAS datasets, and ArcGIS Pro was used to produce NDVI, LiDAR intensity, hillshade and elevation products through repeatable ModelBuilder workflows. Monthly survey datasets were kept as separate copies, with earlier processing stages and offline and cloud backups preserved.</span></p>
+<p class="abstract"><em>Summary</em>&mdash;<span>This report documents the UAV remote-sensing and GIS work carried out to support research on deficit irrigation of Norton grapevines at the Missouri State University Fruit Experiment Station. A DJI Matrice 300 carrying a MicaSense Altum-PT multispectral sensor, together with a UAV LiDAR scanner, was flown over the vineyard research plots, and ten ground control points were surveyed with RTK GPS. The author helped collect all of the field data for these surveys and supported flight operations, including pre-flight checks, battery and firmware management, and flight logging. In Agisoft Metashape Professional, 1,461 images were processed into 812 depth maps, a dense point cloud of 108,315,000 points, and a digital elevation model and orthomosaic, both at 2.06&nbsp;cm/pixel. LiDAR data were processed in DJI Terra and organized as full and ground-classified LAS datasets, and ArcGIS Pro was used to produce NDVI, LiDAR intensity, hillshade and elevation products through repeatable ModelBuilder workflows. Monthly survey datasets were kept as separate copies, with earlier processing stages and offline and cloud backups preserved.</span></p>
 <p class="terms"><em>Keywords</em>&mdash;<span>UAV, multispectral imaging, MicaSense Altum-PT, LiDAR, photogrammetry, RTK GNSS, ground control points, ArcGIS Pro, ModelBuilder, precision viticulture, deficit irrigation.</span></p>
 
 <h2>1. Research Objective and Agricultural Context</h2>
@@ -123,8 +123,9 @@ ul.tight li,ol.tight li{margin-bottom:4px}
 <h2>2. Role and Scope of Work</h2>
 <p>The author&rsquo;s role was on the remote-sensing and geospatial data-development side of the project. The irrigation experiment itself, including its treatments and biological field measurements, was not part of the author&rsquo;s work. The author&rsquo;s work covered:</p>
 <ol class="tight">
-  <li>UAV multispectral and LiDAR data acquisition over the vineyard research plots.</li>
+  <li>Helping collect all of the field data: UAV multispectral and LiDAR flights over the vineyard research plots.</li>
   <li>Surveying ground control points with RTK GPS for georeferencing.</li>
+  <li>Flight operations: pre-flight checks, battery and firmware management, and a flight log for every mission.</li>
   <li>Photogrammetric processing of 1,461 UAV images in Agisoft Metashape Professional.</li>
   <li>Producing the dense point cloud, depth maps, orthomosaic and digital elevation model.</li>
   <li>Processing LiDAR data and organizing full and ground-classified LAS datasets.</li>
@@ -152,7 +153,14 @@ ul.tight li,ol.tight li{margin-bottom:4px}
 </div>
 
 <h2>4. Field Data Acquisition</h2>
-<p>Multispectral imagery and LiDAR data were collected over the vineyard plots from the Matrice 300. Before processing, ground control points were placed around the plots and their positions surveyed with RTK GPS (Fig.&nbsp;1), giving the photogrammetric and LiDAR products a common, accurate spatial reference. Field work also included pre-flight checks, battery and firmware management, and flight logging.</p>
+<p>The author helped collect all of the field data for the project. Multispectral imagery and LiDAR data were collected over the vineyard plots from the Matrice 300, and ten ground control points were placed around the plots and surveyed with RTK GPS (Fig.&nbsp;1), giving the photogrammetric and LiDAR products a common, accurate spatial reference. Each field day followed the same routine:</p>
+<ul class="tight">
+  <li><b>Pre-flight checks:</b> aircraft and sensor condition, battery charge, firmware updates for the aircraft and sensors, and RTK readiness.</li>
+  <li><b>Ground control:</b> placing the GCP targets and recording their positions with the RTK GPS receivers.</li>
+  <li><b>Data capture:</b> multispectral and LiDAR flights over the research plots.</li>
+  <li><b>Flight logging:</b> recording every flight in the flight log and tracking battery use after landing.</li>
+  <li><b>Data hand-off:</b> copying the raw imagery and LiDAR files from the field, organized by survey date and sensor, for processing.</li>
+</ul>
 
 <figure class="wide">
   <div class="duo">
@@ -245,7 +253,8 @@ ul.tight li,ol.tight li{margin-bottom:4px}
   <div class="scroll"><table>
     <thead><tr><th>Component</th><th style="text-align:left">Work completed</th></tr></thead>
     <tbody>
-      <tr><td>Acquisition</td><td style="text-align:left">Multispectral (Altum-PT) and LiDAR flights; 1,461 images</td></tr>
+      <tr><td>Field data collection</td><td style="text-align:left">Helped collect all field data: multispectral (Altum-PT) and LiDAR flights; 1,461 images</td></tr>
+      <tr><td>Flight operations</td><td style="text-align:left">Pre-flight checks, battery and firmware management, flight logs</td></tr>
       <tr><td>Ground control</td><td style="text-align:left">10 GCPs surveyed with RTK GPS</td></tr>
       <tr><td>Photogrammetry</td><td style="text-align:left">812 depth maps; 108,315,000-point dense cloud; DEM and orthomosaic at 2.06 cm/px; 3D mesh</td></tr>
       <tr><td>LiDAR</td><td style="text-align:left">Full and ground-classified LAS datasets; intensity raster</td></tr>
