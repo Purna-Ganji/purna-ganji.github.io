@@ -371,10 +371,6 @@ main:focus { outline: none; }
 .writeup p { margin: 0 0 8px; }
 .writeup ul { margin: 0 0 8px; padding-left: 1.2em; }
 .writeup li { margin-bottom: 4px; }
-.writeup-toggle { margin-top: 12px; border-top: 1px solid var(--line); padding-top: 10px; }
-.writeup-toggle summary { cursor: pointer; color: var(--accent); font-weight: 700; min-height: 44px; display: flex; align-items: center; }
-.writeup-toggle summary:hover { color: var(--accent-dark); }
-.writeup-toggle[open] summary { margin-bottom: 8px; }
 .gallery-item > small { display: block; padding: 0 12px 12px; color: var(--text-2); font-size: 0.8rem; line-height: 1.4; }
 .map-viewer { width: min(1280px, 100%); height: min(88vh, 900px); display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) auto; gap: 0; background: var(--surface-strong); border-radius: 16px; overflow: hidden; }
 .map-figure { margin: 0; background: #0d171d; display: grid; place-items: center; min-height: 0; padding: 12px; }
@@ -390,6 +386,30 @@ main:focus { outline: none; }
   .map-nav { grid-column: auto; }
 }
 .lightbox-close { z-index: 2; background: rgb(0 0 0 / 0.5); border-radius: 50%; }
-.gis-grid .project-card:has(details[open]) { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 24px; align-items: start; }
-.gis-grid .project-card:has(details[open]) .project-img { position: sticky; top: 84px; aspect-ratio: auto; object-fit: contain; }
-@media (max-width: 720px) { .gis-grid .project-card:has(details[open]) { grid-template-columns: minmax(0, 1fr); } .gis-grid .project-card:has(details[open]) .project-img { position: static; } }
+/* GIS landscape analysis page (#/gis) */
+.gis-page .back { display: inline-block; margin-bottom: 18px; font-weight: 700; }
+.gis-page-title { font-size: clamp(1.9rem, 4vw, 2.6rem); margin-bottom: 18px; }
+.gis-toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 28px; }
+.gis-toc .chip { display: inline-flex; align-items: center; min-height: 40px; }
+.gis-project { padding: clamp(20px, 3vw, 34px); margin-bottom: 26px; scroll-margin-top: 12px; }
+.gis-project h2 { font-size: clamp(1.4rem, 2.6vw, 1.9rem); margin-bottom: 8px; }
+.gis-subtitle { color: var(--accent); font-weight: 700; font-size: 0.92rem; margin: 0 0 18px; }
+.gis-hero { display: block; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); background: #fff; }
+.gis-hero img { display: block; width: 100%; max-height: 640px; object-fit: contain; background: #fff; }
+.gis-intro { margin: 16px 0; color: var(--text-0); font-size: 1.02rem; }
+.gis-project .btn-row { margin: 6px 0 18px; }
+.gis-body { color: var(--text-1); line-height: 1.65; max-width: 78ch; }
+.gis-body h2 { font-size: 1.25rem; margin: 26px 0 10px; }
+.gis-body h3 { font-size: 1.05rem; margin: 20px 0 8px; }
+.gis-body p { margin: 0 0 12px; }
+.gis-body ul, .gis-body ol { margin: 0 0 14px; padding-left: 1.3em; }
+.gis-body li { margin-bottom: 5px; }
+.gis-body dl { margin: 0 0 14px; padding-left: 1.3em; }
+.gis-body dt { margin-bottom: 5px; }
+.gis-body dt::before { content: "• "; color: var(--accent); }
+.gis-body code { font-size: 0.9em; background: var(--accent-soft); padding: 1px 5px; border-radius: 5px; }
+.gis-body strong { color: var(--text-0); }
+.gis-body .info-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 16px; margin: 18px 0; max-width: none; }
+.gis-body .info-block { border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; background: rgb(255 255 255 / 0.6); }
+.gis-body .info-block h3 { margin-top: 0; }
+.gis-top { margin: 18px 0 0; font-size: 0.9rem; }

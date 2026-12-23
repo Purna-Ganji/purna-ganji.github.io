@@ -13,7 +13,7 @@ const sections = [
 ];
 
 export function scrollToSection(id) {
-  if (window.location.hash.startsWith('#/project/')) {
+  if (window.location.hash.startsWith('#/project/') || window.location.hash.startsWith('#/gis')) {
     // Leave the project page first, then scroll once the home page renders.
     window.location.hash = '';
     setTimeout(() => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' }), 50);
