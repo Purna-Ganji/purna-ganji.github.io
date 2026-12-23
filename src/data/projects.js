@@ -22,7 +22,7 @@ export const projects = [
     image: '/images/projects/treasure-beach.jpg',
     summary: 'PyTorch Mask R-CNN instance segmentation on 2 cm UAV imagery to map buildings in a flood-prone coastal community. Reached 0.87 mAP and detected 1,107 of 1,300 structures (85%).',
     tech: ['Python', 'PyTorch', 'Mask R-CNN', 'ArcGIS Pro'],
-    links: { github: 'https://github.com/Purna-Ganji/AI-Driven-Automated-Structure-Mapping-for-Treasure-Beach-Jamaica.', doc: 'https://purna-ganji.github.io/AI-Driven-Automated-Structure-Mapping-for-Treasure-Beach-Jamaica./' },
+    links: { doc: 'https://purna-ganji.github.io/AI-Driven-Automated-Structure-Mapping-for-Treasure-Beach-Jamaica./' },
   },
   {
     slug: 'vine-trunk-detection',
