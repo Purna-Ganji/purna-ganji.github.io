@@ -2,12 +2,13 @@ import { useMemo, useState } from 'react';
 import { projects, gisProjects } from '../data/projects.js';
 import { reports } from '../data/reports.js';
 import ProjectImage from './ProjectImage.jsx';
+import Writeup from './Writeup.jsx';
 
 const hasCaseStudy = (p) => Boolean(p.problem || p.method || p.result);
 
 function Links({ p }) {
   const report = Boolean(reports[p.slug]);
-  const { github, demo, poster, files, paper } = p.links;
+  const { github, demo, poster, files, paper, docLabel } = p.links;
   // An online report replaces the external document link on the card.
   const doc = report ? '' : p.links.doc;
   if (!github && !demo && !doc && !poster && !files && !paper && !report && !hasCaseStudy(p)) return null;
@@ -19,10 +20,10 @@ function Links({ p }) {
         hasCaseStudy(p) && <a href={`#/project/${p.slug}`}>Case study</a>
       )}
       {paper && (
-      <a href={paper} target="_blank" rel="noreferrer">
-        Read report
-      </a>
-    )}
+        <a href={paper} target="_blank" rel="noreferrer">
+          Read report
+        </a>
+      )}
       {github && (
         <a href={github} target="_blank" rel="noreferrer">
           View code
@@ -30,7 +31,7 @@ function Links({ p }) {
       )}
       {doc && (
         <a href={doc} target="_blank" rel="noreferrer">
-          {paper ? 'Slides (PDF)' : 'Report'}
+          {docLabel || 'Report'}
         </a>
       )}
       {demo && (
@@ -128,8 +129,15 @@ export default function Projects() {
             <article key={g.title} className="project-card project-card--secondary glass">
               {g.image && <ProjectImage src={g.image} title={g.title} className="project-img" />}
               <div>
+                {g.meta && <p className="meta">{g.meta}</p>}
                 <h3>{g.title}</h3>
                 <p>{g.summary}</p>
+                {g.sections?.length > 0 && (
+                  <details className="writeup-toggle">
+                    <summary>Read full write-up</summary>
+                    <Writeup sections={g.sections} />
+                  </details>
+                )}
                 {g.doc && (
                   <p className="project-links">
                     <a href={g.doc} target="_blank" rel="noreferrer">
