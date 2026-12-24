@@ -91,7 +91,7 @@ export const projects = [
     title: 'Explainable AI for UAV-Based Structure Detection',
     period: 'Sep 2025 – Dec 2025',
     tags: ['GeoAI', 'Deep Learning'],
-    image: '/images/projects/xai-notebooks.webp',
+    image: '/images/projects/xai-dashboard.webp',
     summary: 'Benchmarked explainable-AI methods on Mask R-CNN building detection and built a Dash/Plotly dashboard to inspect them.',
     tech: ['Python', 'PyTorch', 'Rasterio', 'Dash', 'Plotly', 'LIME', 'RISE', 'Occlusion'],
     links: { doc: 'https://drive.google.com/file/d/1Mvjz19M-1zSE6OUw9chRny0xPMaDI4l8/view?usp=sharing' },
