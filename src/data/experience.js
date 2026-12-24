@@ -134,7 +134,7 @@ export const presentations = [
     date: 'March 2026',
     image: '/images/projects/xai-notebooks.webp',
     summary: 'Benchmarked explainable-AI methods (LIME, RISE, Occlusion) on Mask R-CNN building detection, with a Dash/Plotly dashboard for inspecting saliency maps.',
-    file: 'https://drive.google.com/file/d/1Mvjz19M-1zSE6OUw9chRny0xPMaDI4l8/view?usp=sharing',
+    file: 'https://drive.google.com/file/d/1QHXGVv-LKb4CoKeJZLQUIvOlKOJYkQdz/view?usp=sharing',
   },
   {
     title: 'AI-Driven Structure Mapping, Treasure Beach, Jamaica',
@@ -142,7 +142,7 @@ export const presentations = [
     date: 'March 2025',
     image: '/images/projects/treasure-beach.jpg',
     summary: 'Poster on Mask R-CNN building detection from drone imagery for flood-exposure mapping.',
-    file: 'https://purna-ganji.github.io/AI-Driven-Automated-Structure-Mapping-for-Treasure-Beach-Jamaica./',
+    file: 'https://drive.google.com/file/d/1CtFdfnUijKIRRPLuy6qS5B4PLhzKY_tn/view?usp=sharing',
   },
 ];
 
