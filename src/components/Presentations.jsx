@@ -19,7 +19,7 @@ export default function Presentations() {
                 {p.file && (
                   <p className="project-links">
                     <a href={p.file} target="_blank" rel="noreferrer">
-                      View document
+                      View poster
                     </a>
                   </p>
                 )}
