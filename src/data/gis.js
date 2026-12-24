@@ -8,7 +8,7 @@ export const gisProjects = [
     meta: "Landscape Analysis (GEO 669) · ArcGIS Pro · Spatial Overlay · 10 km Buffer",
     summary: "Filtered Missouri’s 303(d) list to rural nonpoint-source streams impaired by E. coli, built a 10 km buffer, merged DNR and Department of Conservation lands, and selected the lands inside the buffer to map conservation areas most at risk of waterborne contamination (GEO 669, ArcGIS Pro).",
     image: "/images/maps/gis-vulnerable-lands.png",
-    doc: "https://livemissouristate-my.sharepoint.com/:f:/g/personal/pg84s_login_missouristate_edu/EhDkzcRXjIpNsOKkma8lL4gBHVtnx9fK4_sDUioIfKSQTg?e=4dVSuI",
+    doc: "https://drive.google.com/drive/folders/1UZ6RLwaKl2f2m0FwdVY2jLw4b5D-7VBN?usp=sharing",
   },
   {
     id: "precip-interpolation",
@@ -16,7 +16,7 @@ export const gisProjects = [
     meta: "Landscape Analysis (GEO 669) · ArcGIS Pro · Spatial Analyst · Ordinary Kriging · Zonal Statistics",
     summary: "Interpolated rain-gauge totals from the August 18–20, 2007 storm with Ordinary Kriging (exponential semivariogram, 1 km cells), converted the surface to rainfall volume, and used Zonal Statistics to total and normalize rainfall for each Level-07 minor watershed.",
     image: "/images/maps/gis-precipitation-interpolation.jpg",
-    doc: "https://livemissouristate-my.sharepoint.com/:f:/g/personal/pg84s_login_missouristate_edu/Er2hcterA8hKpVlTjQDL-XEBg63xJTq7KDYO-fspt8rw7Q?e=nebIZc",
+    doc: "https://drive.google.com/drive/folders/1-OGhqnYUgrgIFh0DKJP17GQsCI5dz5q7?usp=sharing",
   },
   {
     id: "viewsheds",
@@ -24,7 +24,7 @@ export const gisProjects = [
     meta: "Landscape Analysis (GEO 669) · ArcGIS Pro · DEM-based visibility · Observer points & tower height",
     summary: "Ran a geodesic frequency viewshed on a 30 m DEM to test whether flood-monitoring stations could reach at least two 800 MHz towers by line of sight. No station met the two-tower redundancy rule, so the report recommends added towers or repeaters, taller masts or other backhaul.",
     image: "/images/maps/gis-viewsheds.jpg",
-    doc: "https://livemissouristate-my.sharepoint.com/:f:/g/personal/pg84s_login_missouristate_edu/EhDkzcRXjIpNsOKkma8lL4gBHVtnx9fK4_sDUioIfKSQTg?e=aIJ0SQ",
+    doc: "https://drive.google.com/drive/folders/1hH4tIlSEyp_Yawh-nJ-twArkgZg4-jg2?usp=sharing",
   },
   {
     id: "watershed-delineation",
@@ -32,6 +32,6 @@ export const gisProjects = [
     meta: "Surface Hydrology Modeling · ArcGIS Pro · LiDAR DEM · Watershed Delineation",
     summary: "Conditioned a 3 m LiDAR DEM (Fill), derived D8 flow direction and flow accumulation, snapped the pour point to the main channel and delineated the Garvin Brook watershed, then checked the boundary against hillshade and aerial imagery.",
     image: "/images/maps/gis-watershed-delineation.jpg",
-    doc: "https://livemissouristate-my.sharepoint.com/:f:/g/personal/pg84s_login_missouristate_edu/Erp63jie6HRCqHteGalnlC8BLQMPEN8sX0Af90k6EK4iNw?e=8daqpD",
+    doc: "https://drive.google.com/drive/folders/17BetG9EzPjU3Egflq-dxXqSKO2FPq_Q4?usp=sharing",
   },
 ];
