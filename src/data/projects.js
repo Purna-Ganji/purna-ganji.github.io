@@ -76,7 +76,7 @@ export const projects = [
     image: '/images/projects/wichita-auto-theft.jpg',
     summary: 'Optimized Hot Spot Analysis (Getis-Ord Gi*) of 420 auto thefts from the Wichita Police Department’s public 90-day crime feed, finding 36% of thefts in 13% of the active urban area.',
     tech: ['ArcGIS Pro', 'Getis-Ord Gi*', 'Arcade', 'ArcGIS REST'],
-    links: { files: 'https://livemissouristate-my.sharepoint.com/:f:/g/personal/pg84s_login_missouristate_edu/IgAGnJ8HqisVQIUx8IyBdmSxAQQwRJZxFyE-QRoDIfVASpc?e=bX8SSF' },
+    links: { files: 'https://drive.google.com/drive/folders/17pyx3HDv6gVPrrzamyEgl3XoXLmx814s?usp=sharing' },
   },
   {
     slug: 'explainable-ai-geospatial',
@@ -94,7 +94,7 @@ export const projects = [
     image: '/images/projects/xai-notebooks.webp',
     summary: 'Benchmarked explainable-AI methods on Mask R-CNN building detection and built a Dash/Plotly dashboard to inspect them.',
     tech: ['Python', 'PyTorch', 'Rasterio', 'Dash', 'Plotly', 'LIME', 'RISE', 'Occlusion'],
-    links: { doc: 'https://livemissouristate-my.sharepoint.com/:b:/g/personal/pg84s_login_missouristate_edu/IQA_laDcoSJcT7nPAxVSE5P3AaiPu0VNYzjB9EUGpUoQ8Fw?e=aiL5Te' },
+    links: { doc: 'https://drive.google.com/file/d/1Mvjz19M-1zSE6OUw9chRny0xPMaDI4l8/view?usp=sharing' },
   },
   {
     slug: 'sentinel-landcover',
@@ -112,7 +112,7 @@ export const projects = [
     image: '/images/projects/sentinel-landcover.jpg',
     summary: 'SVM land-cover classification of Sentinel-2 imagery (86.0% overall accuracy) with three-date change detection.',
     tech: ['ENVI', 'Sentinel-2', 'SVM', 'NDVI'],
-    links: { paper: '/Reports/Sentinel-2-Land-Cover.html', doc: 'https://livemissouristate-my.sharepoint.com/:b:/g/personal/pg84s_login_missouristate_edu/EQxn0fbc-pNFuGQysVVW3qABNUbl0BNSX8mscBD2f4Acfg?e=bGgak0', docLabel: 'Slides (PDF)' },
+    links: { paper: '/Reports/Sentinel-2-Land-Cover.html', doc: 'https://drive.google.com/file/d/1VLV8EHEMSALtmI2mFs6rmjSqhSPKjcC7/view?usp=sharing', docLabel: 'Slides (PDF)' },
   },
   {
     slug: 'neon-plant-diversity',

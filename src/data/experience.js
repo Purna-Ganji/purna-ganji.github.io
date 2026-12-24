@@ -56,7 +56,7 @@ export const experience = [
       'Documented research in Word and Excel and presented findings to faculty in PowerPoint.',
     ],
     links: [
-      { label: 'AI-Driven Structure Mapping (document)', href: 'https://livemissouristate-my.sharepoint.com/:w:/g/personal/pg84s_login_missouristate_edu/EZE8gr5DXOxOnukEzGI5M3gBpk-XKuHAW9c7_aKrB7knRw?e=5H0uw3' },
+      { label: 'AI-Driven Structure Mapping (document)', href: 'https://drive.google.com/file/d/1PBlogdvHfzxGYEbjMufU6KderG6mD3Is/view?usp=sharing' },
       { label: 'Mountain Grove UAV report', href: '#/project/vineyard-uav-acquisition' },
     ],
   },
@@ -134,7 +134,7 @@ export const presentations = [
     date: 'March 2026',
     image: '/images/projects/xai-notebooks.webp',
     summary: 'Benchmarked explainable-AI methods (LIME, RISE, Occlusion) on Mask R-CNN building detection, with a Dash/Plotly dashboard for inspecting saliency maps.',
-    file: 'https://livemissouristate-my.sharepoint.com/:b:/g/personal/pg84s_login_missouristate_edu/IQA_laDcoSJcT7nPAxVSE5P3AaiPu0VNYzjB9EUGpUoQ8Fw?e=aiL5Te',
+    file: 'https://drive.google.com/file/d/1Mvjz19M-1zSE6OUw9chRny0xPMaDI4l8/view?usp=sharing',
   },
   {
     title: 'AI-Driven Structure Mapping, Treasure Beach, Jamaica',
