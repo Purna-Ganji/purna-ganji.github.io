@@ -279,6 +279,7 @@ export const maps = [
   },
   {
     title: "U.S. Solar Potential and Existing Solar Generation",
+    report: "/Reports/US-Solar-Infrastructure.html",
     image: "/images/maps/usa-solar.jpg",
     subtitle: "Multi-layer geovisualization · PV kWh/m²/day · Graduated solar plant capacity · Transmission voltage classes",
     tags: ["Renewable Energy", "Solar Potential", "Graduated Symbols", "Transmission Lines", "ArcGIS Pro", "Esri Living Atlas"],
@@ -321,6 +322,7 @@ export const maps = [
   },
   {
     title: "California Solar Generation Capacity by County",
+    report: "/Reports/US-Solar-Infrastructure.html",
     image: "/images/maps/california-solar.jpg",
     subtitle: "County choropleth · Spatial Join aggregation · Net Summer Capacity (MW) · Reference overlays",
     tags: ["California", "Choropleth", "Spatial Join", "Solar Capacity", "ArcGIS Pro", "Renewable Energy"],

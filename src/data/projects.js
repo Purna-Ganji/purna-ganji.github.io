@@ -115,6 +115,21 @@ export const projects = [
     links: { paper: '/Reports/Sentinel-2-Land-Cover.html', doc: 'https://drive.google.com/file/d/1VLV8EHEMSALtmI2mFs6rmjSqhSPKjcC7/view?usp=sharing', docLabel: 'Slides (PDF)' },
   },
   {
+    slug: 'us-solar-infrastructure',
+    title: 'U.S. Solar Potential, Generation & Transmission',
+    period: 'Nov – Dec 2025',
+    tags: ['GIS', 'Cartography'],
+    image: '/images/projects/us-solar.webp',
+    summary: 'Multi-scale geovisualization in ArcGIS Pro: a national map overlaying untapped solar potential, solar plants by net summer capacity and the transmission grid, plus a county-level choropleth of California solar capacity built with a spatial join.',
+    tech: ['ArcGIS Pro', 'Esri Living Atlas', 'EIA-860', 'Spatial Join', 'Cartography'],
+    links: {
+      paper: '/Reports/US-Solar-Infrastructure.html',
+      doc: 'https://drive.google.com/file/d/1s4zJIJYuoP0nIfHCELwGkR0yzMmCuTVG/view?usp=sharing',
+      docLabel: 'Original report',
+      files: 'https://drive.google.com/drive/folders/1ASpXsBVBAr-hbBjVbtFi3XfqvsMWjszO?usp=sharing',
+    },
+  },
+  {
     slug: 'neon-plant-diversity',
     title: 'NEON Plant Diversity Analysis',
     period: 'Feb 2026',

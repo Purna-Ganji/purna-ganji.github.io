@@ -65,6 +65,13 @@ export default function Gallery() {
               <h3>{m.title}</h3>
               {m.subtitle && <p className="project-sub">{m.subtitle}</p>}
               {m.summary && <p className="map-summary">{m.summary}</p>}
+              {m.report && (
+                <p>
+                  <a className="btn btn-primary" href={m.report} target="_blank" rel="noreferrer">
+                    Read full report
+                  </a>
+                </p>
+              )}
               {m.sections?.length > 0 && <Writeup sections={m.sections} />}
             </div>
             <div className="map-nav">
