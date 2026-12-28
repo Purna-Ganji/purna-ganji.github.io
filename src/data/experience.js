@@ -42,11 +42,10 @@ export const experience = [
     period: 'Nov 2024 – May 2026',
     logo: '/images/logos/missouri-state.png',
     points: [
-      'Built PyTorch Mask R-CNN models for building extraction from UAV imagery; the Treasure Beach, Jamaica model reached 0.87 mAP and detected 1,107 of 1,300 structures (85%).',
+      'Trained PyTorch Mask R-CNN (ResNet-152) building-extraction models in ArcGIS Pro on hand-labeled 2 cm UAV imagery for flood-risk mapping in Treasure Beach, Jamaica; tuned training data, epochs, tile size and NMS to reach 0.87 mAP and detect 1,107 of 1,338 structures (83%), outperforming six pretrained Living Atlas models.',
       'Worked on object detection and semantic segmentation with ArcGIS deep-learning tools.',
       'Benchmarked four explainable-AI methods, including LIME, RISE and Occlusion, on Mask R-CNN models and built a Dash/Plotly dashboard so analysts could inspect saliency maps and segmentation overlays.',
       'Improved geospatial data-processing efficiency by 30% with Python, ArcPy and pandas pipelines for raster and vector preparation, validation and QA/QC.',
-      'Supported watershed delineation, hydrologic conditioning and viewshed analysis from terrain models.',
       'Published interactive maps and dashboards through ArcGIS Online, Experience Builder, Field Maps and Survey123.',
       'Executed UAV multispectral, thermal (IR) and LiDAR missions over walnut orchards and vineyard rows at the Fruit Experiment Station, Mountain Grove, with GPS/GNSS, RTK and ground control points, flight logs and pre-flight checks.',
       'Generated orthomosaics, point clouds, DEM/DSM/DTM and contour surfaces; cleaned and classified point clouds for terrain analysis and 3D modelling.',
