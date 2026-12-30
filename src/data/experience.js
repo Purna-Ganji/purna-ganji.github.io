@@ -46,7 +46,7 @@ export const experience = [
       'Worked on object detection and semantic segmentation with ArcGIS deep-learning tools.',
       'Benchmarked four explainable-AI methods, including LIME, RISE and Occlusion, on Mask R-CNN models and built a Dash/Plotly dashboard so analysts could inspect saliency maps and segmentation overlays.',
       'Improved geospatial data-processing efficiency by 30% with Python, ArcPy and pandas pipelines for raster and vector preparation, validation and QA/QC.',
-      'Published interactive maps and dashboards through ArcGIS Online, Experience Builder, Field Maps and Survey123.',
+      'Published interactive maps and dashboards through ArcGIS Online, Experience Builder. Collected and managed field data with ArcGIS Field Maps and Survey123 forms.',
       'Executed UAV multispectral, thermal (IR) and LiDAR missions over walnut orchards and vineyard rows at the Fruit Experiment Station, Mountain Grove, with GPS/GNSS, RTK and ground control points, flight logs and pre-flight checks.',
       'Generated orthomosaics, point clouds, DEM/DSM/DTM and contour surfaces; cleaned and classified point clouds for terrain analysis and 3D modelling.',
       'Ran NDVI, canopy, thermal-band and spectral-feature workflows for crop-health and land-surface monitoring using ArcGIS Pro Spatial Analyst and Image Analyst.',
